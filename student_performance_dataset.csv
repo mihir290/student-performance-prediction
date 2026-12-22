@@ -1,0 +1,1001 @@
+student_id,gender,study_hours_per_day,attendance_pct,previous_score,assignment_completion_pct,practice_papers_solved,sleep_hours,tutoring,internet_access,extracurricular,parent_education,final_score,pass_status,grade
+STU0001,Male,4.5,71.4,59.5,59.6,9,5.5,No,No,No,High School,57.9,Pass,D
+STU0002,Female,5.2,62.5,55.2,68.0,13,6.4,Yes,Yes,No,Bachelor's,69.5,Pass,C
+STU0003,Male,4.0,77.8,73.7,74.6,8,8.7,No,No,Yes,High School,61.4,Pass,C
+STU0004,Male,3.3,77.7,56.3,57.5,3,7.7,Yes,Yes,No,High School,67.5,Pass,C
+STU0005,Female,3.7,71.8,73.1,86.7,5,5.8,No,Yes,Yes,Bachelor's,81.3,Pass,A
+STU0006,Male,6.0,83.5,62.1,86.3,12,6.6,Yes,No,No,Bachelor's,85.6,Pass,A
+STU0007,Male,6.1,80.9,51.2,94.4,4,6.6,No,Yes,No,PhD,76.6,Pass,B
+STU0008,Male,5.1,80.7,62.8,76.1,7,6.3,Yes,Yes,Yes,High School,74.3,Pass,B
+STU0009,Female,9.3,92.9,78.1,91.6,20,4.9,Yes,Yes,Yes,Master's,91.8,Pass,A+
+STU0010,Female,5.3,78.8,52.4,93.2,5,6.1,No,Yes,No,Bachelor's,66.5,Pass,C
+STU0011,Female,5.4,97.4,83.8,78.9,9,8.5,Yes,Yes,Yes,Bachelor's,100.0,Pass,A+
+STU0012,Male,6.2,78.2,73.4,80.9,11,6.5,Yes,Yes,No,Bachelor's,82.0,Pass,A
+STU0013,Male,4.8,65.3,45.6,73.2,5,6.8,No,Yes,No,Bachelor's,56.1,Pass,D
+STU0014,Male,5.7,62.0,51.8,58.2,4,7.1,Yes,Yes,No,PhD,71.8,Pass,B
+STU0015,Female,4.9,80.8,51.4,77.4,6,9.5,No,Yes,Yes,Bachelor's,68.7,Pass,C
+STU0016,Female,3.1,68.4,67.1,71.5,5,6.9,No,Yes,No,High School,58.8,Pass,D
+STU0017,Male,3.8,69.6,56.1,85.1,12,8.2,Yes,Yes,No,Bachelor's,71.2,Pass,B
+STU0018,Female,5.9,87.1,62.3,91.1,10,6.2,No,Yes,Yes,Master's,76.9,Pass,B
+STU0019,Male,8.4,87.0,91.5,100.0,15,6.6,Yes,Yes,Yes,High School,100.0,Pass,A+
+STU0020,Male,5.3,74.5,67.4,77.6,14,6.9,No,Yes,Yes,Bachelor's,84.8,Pass,A
+STU0021,Male,4.3,63.2,76.8,62.7,4,6.0,Yes,Yes,Yes,Master's,68.9,Pass,C
+STU0022,Female,1.5,47.9,32.8,74.8,0,6.7,Yes,Yes,No,Master's,48.6,Pass,D
+STU0023,Male,3.8,88.5,71.2,58.2,7,7.9,Yes,Yes,Yes,PhD,80.8,Pass,A
+STU0024,Male,4.0,71.9,73.1,59.4,10,6.0,No,Yes,No,Bachelor's,82.2,Pass,A
+STU0025,Male,4.7,84.2,62.4,82.1,9,6.9,No,Yes,Yes,Bachelor's,76.7,Pass,B
+STU0026,Female,9.6,99.0,89.5,100.0,18,7.7,No,Yes,Yes,High School,100.0,Pass,A+
+STU0027,Female,5.5,96.2,85.7,87.2,7,6.0,No,Yes,Yes,PhD,92.0,Pass,A+
+STU0028,Female,5.3,78.1,79.1,91.8,10,8.2,No,Yes,No,Bachelor's,81.1,Pass,A
+STU0029,Female,1.6,65.4,37.2,41.3,5,7.0,No,Yes,No,Master's,35.4,Fail,F
+STU0030,Male,4.6,75.5,49.7,66.7,2,6.7,No,Yes,Yes,Bachelor's,58.7,Pass,D
+STU0031,Male,6.1,100.0,44.9,59.4,8,4.6,No,Yes,No,Bachelor's,56.7,Pass,D
+STU0032,Male,5.6,80.3,63.4,80.3,5,6.5,Yes,Yes,Yes,Master's,69.2,Pass,C
+STU0033,Female,5.2,79.2,68.8,64.3,7,7.3,No,Yes,Yes,Bachelor's,73.7,Pass,B
+STU0034,Female,5.5,89.0,68.7,66.8,10,8.9,No,Yes,Yes,Master's,67.7,Pass,C
+STU0035,Female,2.5,83.2,35.1,67.8,4,7.6,Yes,Yes,No,Bachelor's,53.7,Pass,D
+STU0036,Female,6.6,79.2,71.6,98.4,14,8.2,No,Yes,No,Bachelor's,86.6,Pass,A
+STU0037,Female,4.8,73.3,62.1,74.6,5,5.5,Yes,No,No,Bachelor's,65.1,Pass,C
+STU0038,Female,2.0,58.3,36.2,63.0,0,6.8,No,Yes,Yes,Bachelor's,40.5,Fail,F
+STU0039,Female,4.3,74.5,64.6,79.3,8,8.3,No,Yes,Yes,Bachelor's,71.4,Pass,B
+STU0040,Male,5.3,79.9,73.9,76.4,7,5.9,No,Yes,No,High School,68.1,Pass,C
+STU0041,Female,5.1,76.8,95.1,71.6,16,8.0,No,Yes,Yes,High School,90.3,Pass,A+
+STU0042,Male,3.4,84.9,58.8,75.5,11,7.7,No,Yes,No,Bachelor's,71.3,Pass,B
+STU0043,Male,7.9,81.0,88.8,94.8,19,7.2,Yes,Yes,No,Bachelor's,97.2,Pass,A+
+STU0044,Female,8.5,87.3,66.7,94.9,9,6.5,No,No,Yes,Bachelor's,82.3,Pass,A
+STU0045,Male,0.6,68.6,29.5,59.6,1,5.8,No,No,No,High School,28.7,Fail,F
+STU0046,Male,0.5,59.0,39.5,43.9,2,8.9,Yes,Yes,No,Bachelor's,35.8,Fail,F
+STU0047,Female,4.3,78.8,62.4,88.5,12,7.6,Yes,Yes,Yes,High School,90.9,Pass,A+
+STU0048,Female,5.7,79.5,79.4,85.5,11,7.3,Yes,Yes,No,Master's,88.9,Pass,A
+STU0049,Male,6.0,82.5,64.0,75.8,14,6.4,No,Yes,No,Master's,78.2,Pass,B
+STU0050,Female,7.1,89.5,68.3,88.0,14,6.9,No,Yes,Yes,High School,82.2,Pass,A
+STU0051,Female,5.9,91.3,92.9,78.2,12,7.1,No,No,No,Bachelor's,85.0,Pass,A
+STU0052,Female,5.9,75.7,69.7,91.6,6,7.4,No,Yes,Yes,High School,79.4,Pass,B
+STU0053,Male,1.9,72.6,36.4,48.1,4,7.7,No,Yes,No,High School,40.1,Fail,F
+STU0054,Male,6.2,96.3,93.4,80.3,13,6.0,No,No,No,High School,85.3,Pass,A
+STU0055,Male,4.9,85.1,64.7,75.9,11,5.2,No,Yes,No,High School,65.3,Pass,C
+STU0056,Male,1.3,80.3,64.0,80.4,4,7.0,No,Yes,No,Bachelor's,56.3,Pass,D
+STU0057,Female,1.6,63.8,46.1,73.7,3,4.9,Yes,No,No,Master's,35.7,Fail,F
+STU0058,Male,2.9,71.3,59.8,56.0,6,6.5,No,Yes,Yes,High School,56.6,Pass,D
+STU0059,Female,3.1,58.7,47.4,73.9,4,6.3,No,Yes,Yes,Bachelor's,58.5,Pass,D
+STU0060,Female,5.5,84.6,78.7,95.3,10,7.5,No,Yes,Yes,Master's,89.3,Pass,A
+STU0061,Male,3.8,69.2,59.8,55.1,0,9.2,No,No,No,PhD,63.5,Pass,C
+STU0062,Female,1.9,69.1,63.0,45.4,7,4.7,No,Yes,Yes,Bachelor's,54.1,Pass,D
+STU0063,Male,1.3,51.5,57.8,62.6,0,9.5,Yes,Yes,Yes,High School,48.2,Pass,D
+STU0064,Male,4.8,72.8,68.6,85.0,3,6.6,No,Yes,No,Bachelor's,79.8,Pass,B
+STU0065,Male,0.5,67.1,51.1,75.7,0,7.3,Yes,Yes,Yes,Bachelor's,49.4,Pass,D
+STU0066,Male,5.8,81.4,64.0,68.2,9,5.3,No,No,Yes,PhD,70.4,Pass,B
+STU0067,Male,4.0,100.0,71.2,100.0,11,8.0,Yes,Yes,Yes,Bachelor's,88.6,Pass,A
+STU0068,Female,7.3,100.0,89.2,68.5,7,6.9,No,No,Yes,Bachelor's,95.9,Pass,A+
+STU0069,Female,3.3,84.8,66.5,70.4,6,6.8,No,Yes,No,High School,67.3,Pass,C
+STU0070,Female,5.7,92.2,62.9,73.4,12,4.7,Yes,Yes,Yes,Bachelor's,70.6,Pass,B
+STU0071,Female,10.0,100.0,94.2,100.0,14,7.0,No,No,Yes,Master's,100.0,Pass,A+
+STU0072,Female,2.3,96.0,60.3,89.6,7,7.9,No,Yes,No,Bachelor's,65.9,Pass,C
+STU0073,Male,4.1,86.4,69.1,77.9,8,6.6,No,Yes,No,Bachelor's,77.2,Pass,B
+STU0074,Female,1.4,78.9,58.0,53.0,6,8.3,Yes,No,No,PhD,62.4,Pass,C
+STU0075,Female,2.4,66.0,44.3,66.3,4,8.2,Yes,Yes,No,Master's,55.7,Pass,D
+STU0076,Female,5.4,87.4,74.6,89.4,3,6.2,No,Yes,No,Bachelor's,79.1,Pass,B
+STU0077,Female,7.2,99.8,76.9,78.2,20,8.7,No,No,Yes,Bachelor's,84.0,Pass,A
+STU0078,Male,2.9,73.0,61.3,50.6,8,7.0,No,Yes,No,Bachelor's,63.4,Pass,C
+STU0079,Male,2.5,63.3,41.5,66.3,7,7.0,Yes,Yes,No,Bachelor's,53.4,Pass,D
+STU0080,Male,2.8,73.7,73.6,72.7,5,7.0,No,Yes,Yes,Bachelor's,84.8,Pass,A
+STU0081,Male,4.8,71.0,53.9,56.8,0,7.0,No,Yes,Yes,High School,57.6,Pass,D
+STU0082,Female,2.7,50.9,35.7,63.9,4,4.0,Yes,Yes,Yes,Master's,34.1,Fail,F
+STU0083,Male,2.9,93.6,55.1,78.5,6,6.7,No,Yes,No,PhD,62.0,Pass,C
+STU0084,Female,6.9,84.1,89.0,81.6,13,5.3,Yes,Yes,No,Master's,98.3,Pass,A+
+STU0085,Female,3.4,76.2,48.1,53.3,8,8.8,No,Yes,No,PhD,58.4,Pass,D
+STU0086,Female,6.2,89.2,72.9,93.6,7,8.7,No,Yes,Yes,Master's,79.4,Pass,B
+STU0087,Male,6.2,85.7,61.0,89.9,9,7.9,No,Yes,Yes,Master's,81.8,Pass,A
+STU0088,Female,2.5,82.7,55.1,63.7,6,6.6,No,Yes,Yes,Master's,66.8,Pass,C
+STU0089,Female,2.6,56.2,54.8,59.8,2,5.7,Yes,Yes,No,Bachelor's,55.7,Pass,D
+STU0090,Female,3.9,94.0,53.0,74.7,5,6.1,Yes,Yes,No,Bachelor's,68.3,Pass,C
+STU0091,Female,6.9,95.2,86.0,71.7,14,9.1,Yes,Yes,No,High School,91.6,Pass,A+
+STU0092,Male,4.6,79.2,63.5,77.1,11,6.1,No,No,No,Bachelor's,70.8,Pass,B
+STU0093,Female,2.6,75.3,50.2,47.5,5,4.2,No,Yes,No,High School,41.8,Fail,F
+STU0094,Female,5.2,78.3,73.9,82.2,10,8.1,Yes,Yes,No,High School,83.1,Pass,A
+STU0095,Female,0.5,47.0,34.2,35.3,0,8.6,Yes,No,Yes,Bachelor's,34.5,Fail,F
+STU0096,Male,5.6,89.3,75.3,63.4,7,8.8,Yes,Yes,Yes,Bachelor's,81.4,Pass,A
+STU0097,Female,3.4,56.7,54.9,84.4,2,8.1,No,Yes,Yes,High School,52.6,Pass,D
+STU0098,Female,3.8,82.7,79.5,74.6,7,8.3,No,Yes,Yes,Master's,78.9,Pass,B
+STU0099,Female,4.1,86.2,64.5,79.5,6,7.0,No,Yes,Yes,Master's,78.7,Pass,B
+STU0100,Male,4.9,100.0,83.6,63.0,11,4.5,No,Yes,Yes,High School,65.1,Pass,C
+STU0101,Male,1.1,53.2,55.1,55.6,0,6.9,Yes,Yes,No,High School,36.7,Fail,F
+STU0102,Male,3.9,94.6,60.5,81.7,4,7.6,No,Yes,Yes,Bachelor's,76.5,Pass,B
+STU0103,Female,6.7,80.5,72.4,83.5,14,6.7,No,Yes,No,Master's,93.5,Pass,A+
+STU0104,Male,1.6,55.9,41.4,34.8,0,6.7,Yes,No,No,Master's,34.2,Fail,F
+STU0105,Male,7.8,90.4,83.2,97.4,16,5.8,No,Yes,No,High School,91.1,Pass,A+
+STU0106,Male,0.5,50.4,45.3,59.1,2,5.7,Yes,Yes,No,Master's,37.7,Fail,F
+STU0107,Female,5.6,87.5,72.2,93.1,12,9.0,No,Yes,Yes,High School,79.5,Pass,B
+STU0108,Female,4.5,72.7,68.0,70.7,11,9.1,No,No,No,Bachelor's,70.1,Pass,B
+STU0109,Female,3.8,85.1,65.6,52.4,8,6.9,No,Yes,Yes,PhD,66.4,Pass,C
+STU0110,Male,3.8,68.1,57.3,59.8,7,7.2,No,Yes,No,High School,54.7,Pass,D
+STU0111,Female,4.6,75.4,70.3,69.4,14,5.8,Yes,Yes,Yes,High School,75.3,Pass,B
+STU0112,Female,0.5,53.9,42.1,62.0,0,7.6,No,Yes,Yes,Bachelor's,36.9,Fail,F
+STU0113,Female,5.5,83.1,60.2,49.7,3,8.9,No,Yes,No,Bachelor's,57.3,Pass,D
+STU0114,Male,3.8,70.7,79.9,64.9,4,5.1,No,Yes,No,PhD,71.8,Pass,B
+STU0115,Female,2.8,70.1,42.4,80.4,6,7.4,No,Yes,Yes,PhD,58.3,Pass,D
+STU0116,Male,3.3,84.8,61.9,74.6,5,7.5,Yes,No,No,High School,64.7,Pass,C
+STU0117,Male,3.4,93.0,69.6,88.0,14,7.5,No,Yes,Yes,High School,82.0,Pass,A
+STU0118,Male,4.1,72.7,77.6,55.1,6,8.8,No,Yes,No,Master's,70.8,Pass,B
+STU0119,Female,7.7,83.2,67.3,71.8,13,9.2,Yes,Yes,Yes,High School,85.2,Pass,A
+STU0120,Male,4.6,79.9,68.9,89.7,11,6.6,No,Yes,Yes,Master's,75.7,Pass,B
+STU0121,Male,0.9,67.8,50.8,61.0,1,7.7,No,Yes,Yes,Bachelor's,40.2,Fail,F
+STU0122,Male,4.2,64.4,64.1,73.4,7,7.0,No,Yes,Yes,High School,64.6,Pass,C
+STU0123,Female,3.7,67.5,70.5,59.6,8,6.2,No,Yes,Yes,Master's,69.9,Pass,C
+STU0124,Female,4.6,67.9,67.7,71.5,1,7.2,No,Yes,Yes,High School,58.4,Pass,D
+STU0125,Female,5.7,82.9,67.4,69.1,9,7.7,No,Yes,Yes,Bachelor's,69.8,Pass,C
+STU0126,Female,0.5,65.5,61.5,78.1,6,7.1,Yes,Yes,Yes,Bachelor's,59.6,Pass,D
+STU0127,Female,2.9,68.9,29.1,87.7,2,5.9,No,Yes,No,Bachelor's,41.7,Fail,F
+STU0128,Female,0.5,44.6,40.8,58.9,3,6.4,No,Yes,Yes,Bachelor's,27.9,Fail,F
+STU0129,Female,2.6,65.0,58.8,66.4,2,6.4,No,Yes,No,Bachelor's,60.8,Pass,C
+STU0130,Male,2.8,66.1,51.3,39.9,0,5.9,No,Yes,No,PhD,46.1,Pass,D
+STU0131,Female,5.2,81.1,54.6,61.6,11,7.3,No,Yes,Yes,PhD,79.7,Pass,B
+STU0132,Male,2.8,69.1,73.1,91.1,10,7.4,No,Yes,No,Bachelor's,74.2,Pass,B
+STU0133,Male,3.5,62.1,35.0,53.7,2,8.0,No,No,Yes,High School,44.4,Fail,F
+STU0134,Female,3.4,62.4,49.0,59.1,4,5.9,No,No,Yes,Master's,51.0,Pass,D
+STU0135,Male,6.5,92.5,75.3,97.2,16,6.2,No,Yes,No,PhD,78.6,Pass,B
+STU0136,Female,3.4,80.1,59.0,89.1,5,8.7,Yes,Yes,No,High School,61.7,Pass,C
+STU0137,Male,2.2,65.2,65.8,64.3,2,6.7,No,Yes,No,Bachelor's,57.5,Pass,D
+STU0138,Female,4.5,83.5,59.7,64.6,6,6.9,No,Yes,Yes,Bachelor's,70.7,Pass,B
+STU0139,Male,1.2,71.5,63.0,63.9,5,6.7,No,Yes,No,High School,45.3,Pass,D
+STU0140,Female,4.2,62.6,64.8,60.0,1,8.2,No,No,Yes,Bachelor's,59.0,Pass,D
+STU0141,Female,5.1,87.4,68.3,76.3,10,8.2,No,No,Yes,Bachelor's,70.5,Pass,B
+STU0142,Female,3.0,70.5,66.4,70.1,3,8.2,No,Yes,Yes,Master's,67.5,Pass,C
+STU0143,Male,3.1,93.5,61.0,80.2,10,6.9,Yes,Yes,No,Master's,77.9,Pass,B
+STU0144,Male,3.4,68.4,64.7,90.7,5,5.9,No,Yes,Yes,Master's,71.7,Pass,B
+STU0145,Female,3.7,75.2,48.0,70.4,2,9.1,No,Yes,No,Bachelor's,60.1,Pass,C
+STU0146,Female,1.6,69.4,46.9,76.2,7,7.9,Yes,No,No,Bachelor's,58.1,Pass,D
+STU0147,Female,1.4,64.1,36.6,39.2,0,6.4,Yes,Yes,No,Master's,46.4,Pass,D
+STU0148,Male,4.2,87.4,70.8,78.5,6,8.5,No,No,No,Master's,71.6,Pass,B
+STU0149,Female,3.0,75.7,67.8,62.7,0,6.3,No,Yes,No,Bachelor's,75.4,Pass,B
+STU0150,Female,6.6,87.4,78.8,89.3,10,8.5,No,Yes,Yes,Master's,82.0,Pass,A
+STU0151,Male,0.5,59.8,38.7,59.4,0,8.6,Yes,Yes,Yes,High School,34.5,Fail,F
+STU0152,Male,6.3,89.9,84.5,87.3,13,5.8,No,Yes,No,Master's,94.2,Pass,A+
+STU0153,Female,7.7,100.0,81.5,100.0,15,7.6,No,Yes,Yes,High School,99.8,Pass,A+
+STU0154,Male,8.1,96.6,88.8,100.0,16,7.8,No,Yes,Yes,High School,100.0,Pass,A+
+STU0155,Female,4.7,75.5,66.1,86.7,14,9.5,No,Yes,Yes,Bachelor's,78.2,Pass,B
+STU0156,Male,5.1,83.9,83.4,90.5,8,6.0,Yes,No,Yes,High School,71.4,Pass,B
+STU0157,Female,1.3,50.9,29.5,74.8,0,8.5,No,Yes,Yes,High School,42.8,Fail,F
+STU0158,Male,4.7,88.9,71.3,65.5,6,6.9,Yes,Yes,Yes,High School,76.0,Pass,B
+STU0159,Male,4.0,65.2,43.8,82.2,3,5.5,No,Yes,No,Bachelor's,58.4,Pass,D
+STU0160,Male,0.8,66.9,42.9,44.9,0,6.8,Yes,Yes,Yes,Master's,34.6,Fail,F
+STU0161,Female,3.8,58.3,65.4,60.0,4,6.9,No,Yes,No,High School,60.9,Pass,C
+STU0162,Male,7.4,86.1,65.8,87.6,14,5.7,Yes,Yes,No,Bachelor's,81.0,Pass,A
+STU0163,Female,3.0,78.4,54.3,78.0,8,7.3,No,Yes,Yes,Master's,70.8,Pass,B
+STU0164,Female,2.7,60.3,71.7,61.2,8,8.0,No,Yes,No,High School,65.1,Pass,C
+STU0165,Male,0.5,72.4,22.0,47.9,5,7.2,No,No,No,High School,30.7,Fail,F
+STU0166,Female,2.5,54.9,34.2,56.9,0,6.3,Yes,Yes,No,Master's,39.4,Fail,F
+STU0167,Male,6.0,93.4,84.7,85.6,8,6.7,Yes,No,Yes,Master's,90.8,Pass,A+
+STU0168,Male,6.7,94.9,53.4,94.7,15,6.9,No,Yes,Yes,Bachelor's,81.3,Pass,A
+STU0169,Female,2.0,71.1,40.7,96.0,0,7.1,No,Yes,Yes,Master's,56.7,Pass,D
+STU0170,Male,5.4,82.8,75.5,81.2,6,8.2,No,Yes,No,High School,81.2,Pass,A
+STU0171,Female,5.3,96.0,85.2,76.0,12,7.2,No,Yes,No,Bachelor's,89.8,Pass,A
+STU0172,Male,3.7,84.2,70.7,62.5,7,5.3,No,Yes,No,Master's,61.4,Pass,C
+STU0173,Female,3.8,92.3,72.3,70.7,6,6.3,No,Yes,No,High School,71.9,Pass,B
+STU0174,Male,3.9,89.7,76.8,71.0,6,7.1,Yes,Yes,No,Master's,95.5,Pass,A+
+STU0175,Female,6.2,92.6,64.6,78.9,7,8.2,No,Yes,No,Bachelor's,85.3,Pass,A
+STU0176,Female,4.1,85.2,61.5,78.5,10,8.4,No,Yes,Yes,Master's,59.8,Pass,D
+STU0177,Female,5.1,65.4,66.4,71.5,8,8.9,No,Yes,No,Bachelor's,68.6,Pass,C
+STU0178,Male,3.0,94.2,53.6,89.1,3,7.1,No,No,Yes,Bachelor's,69.3,Pass,C
+STU0179,Male,2.1,65.9,66.9,58.9,0,7.8,No,Yes,Yes,High School,55.1,Pass,D
+STU0180,Male,3.9,89.9,77.2,72.5,4,5.2,No,No,No,High School,62.6,Pass,C
+STU0181,Male,5.9,82.2,79.2,84.9,10,7.4,No,Yes,No,Master's,84.6,Pass,A
+STU0182,Male,2.0,73.8,45.6,70.6,3,5.7,Yes,No,Yes,High School,52.1,Pass,D
+STU0183,Male,4.0,78.1,64.0,91.5,6,6.8,No,No,No,High School,60.8,Pass,C
+STU0184,Female,3.1,73.3,62.6,69.2,0,9.5,No,Yes,Yes,High School,61.3,Pass,C
+STU0185,Male,4.7,75.4,67.2,84.3,8,7.2,No,Yes,Yes,High School,72.9,Pass,B
+STU0186,Male,6.3,93.0,67.5,70.7,6,5.9,No,Yes,Yes,Master's,72.0,Pass,B
+STU0187,Female,5.2,86.4,64.2,88.0,11,7.4,Yes,Yes,No,Bachelor's,88.1,Pass,A
+STU0188,Female,2.3,65.4,41.9,64.5,0,6.3,Yes,Yes,No,PhD,44.1,Fail,F
+STU0189,Male,6.5,72.4,68.3,100.0,9,5.8,Yes,Yes,Yes,High School,75.9,Pass,B
+STU0190,Female,1.6,66.5,57.6,46.4,3,9.3,No,No,Yes,Bachelor's,43.6,Fail,F
+STU0191,Male,4.4,90.9,88.9,73.4,17,8.1,Yes,Yes,Yes,Bachelor's,100.0,Pass,A+
+STU0192,Female,1.9,71.1,68.7,73.4,6,7.3,No,Yes,Yes,Bachelor's,62.1,Pass,C
+STU0193,Female,2.1,80.7,65.7,41.9,5,6.4,No,Yes,No,Master's,50.0,Pass,D
+STU0194,Male,8.0,97.8,79.2,100.0,17,6.5,No,Yes,No,PhD,95.9,Pass,A+
+STU0195,Female,4.3,76.5,62.9,83.0,1,8.7,Yes,Yes,No,Master's,72.7,Pass,B
+STU0196,Female,6.0,100.0,98.0,80.8,9,7.3,No,Yes,Yes,High School,98.2,Pass,A+
+STU0197,Male,0.5,51.9,50.4,60.7,0,4.0,Yes,Yes,No,High School,38.4,Fail,F
+STU0198,Male,7.8,93.8,74.3,75.0,17,9.5,No,Yes,Yes,Bachelor's,94.0,Pass,A+
+STU0199,Female,3.0,73.2,74.6,66.2,10,7.1,Yes,Yes,Yes,High School,76.1,Pass,B
+STU0200,Female,8.4,86.3,85.7,85.1,15,7.3,Yes,Yes,No,Master's,95.1,Pass,A+
+STU0201,Male,1.1,68.7,72.3,55.0,2,8.1,Yes,Yes,No,Bachelor's,68.6,Pass,C
+STU0202,Male,1.7,74.9,42.9,54.0,0,7.4,No,No,No,Bachelor's,42.0,Fail,F
+STU0203,Female,0.5,73.4,42.2,57.9,1,7.8,Yes,No,No,Master's,40.4,Fail,F
+STU0204,Female,4.9,79.2,76.7,73.6,13,6.4,No,Yes,No,Master's,79.8,Pass,B
+STU0205,Female,2.3,79.2,48.1,86.6,5,5.5,No,Yes,No,High School,46.3,Pass,D
+STU0206,Female,3.5,88.7,68.5,72.9,6,7.2,No,Yes,Yes,High School,68.9,Pass,C
+STU0207,Female,3.9,86.4,76.6,85.2,5,8.5,Yes,Yes,Yes,Bachelor's,79.5,Pass,B
+STU0208,Male,4.0,64.7,62.2,61.4,8,6.2,Yes,Yes,Yes,Bachelor's,71.8,Pass,B
+STU0209,Female,4.3,67.6,61.7,63.6,5,6.1,No,Yes,Yes,High School,59.2,Pass,D
+STU0210,Female,5.0,75.7,54.2,49.6,0,8.3,Yes,Yes,Yes,Bachelor's,55.8,Pass,D
+STU0211,Male,5.9,96.6,85.0,75.7,11,6.4,No,No,Yes,Master's,79.9,Pass,B
+STU0212,Male,4.9,73.5,78.8,65.7,5,6.4,Yes,Yes,No,Master's,79.5,Pass,B
+STU0213,Female,2.9,65.3,98.0,75.7,6,6.5,No,No,No,Bachelor's,76.2,Pass,B
+STU0214,Male,1.9,69.5,51.7,70.3,2,6.8,Yes,Yes,No,Bachelor's,53.6,Pass,D
+STU0215,Male,3.4,71.9,63.4,54.1,5,5.1,No,No,Yes,High School,50.4,Pass,D
+STU0216,Male,5.6,87.5,60.8,75.3,12,6.3,Yes,Yes,No,Bachelor's,80.8,Pass,A
+STU0217,Female,5.4,88.7,58.1,61.7,8,7.2,No,Yes,Yes,High School,77.1,Pass,B
+STU0218,Female,7.1,82.0,78.7,85.6,16,7.2,Yes,No,Yes,Bachelor's,88.0,Pass,A
+STU0219,Male,6.1,99.2,87.2,100.0,14,8.2,No,No,Yes,Bachelor's,95.1,Pass,A+
+STU0220,Female,4.4,70.0,54.3,63.9,14,9.0,No,Yes,Yes,High School,69.8,Pass,C
+STU0221,Female,2.8,70.3,65.9,63.4,1,8.6,Yes,Yes,Yes,High School,58.0,Pass,D
+STU0222,Female,2.5,77.6,62.3,78.6,0,8.0,Yes,Yes,No,High School,62.6,Pass,C
+STU0223,Male,5.3,81.8,81.5,91.8,9,6.7,Yes,Yes,No,Master's,89.0,Pass,A
+STU0224,Male,4.8,91.7,65.8,74.7,10,6.2,Yes,Yes,No,Bachelor's,72.0,Pass,B
+STU0225,Female,6.6,90.5,78.3,80.7,4,6.9,Yes,No,Yes,High School,82.3,Pass,A
+STU0226,Male,4.7,77.9,64.9,67.2,9,7.6,No,Yes,No,Master's,74.0,Pass,B
+STU0227,Female,3.4,69.0,39.3,70.9,0,7.8,No,Yes,No,Bachelor's,53.3,Pass,D
+STU0228,Male,5.0,89.8,80.8,86.9,11,7.6,Yes,Yes,Yes,Bachelor's,84.8,Pass,A
+STU0229,Male,7.4,84.9,74.5,65.9,6,6.8,No,Yes,No,PhD,81.5,Pass,A
+STU0230,Female,5.8,84.2,43.5,78.1,7,7.8,Yes,Yes,No,High School,74.4,Pass,B
+STU0231,Female,3.9,86.4,62.8,76.0,10,8.4,No,Yes,Yes,High School,82.4,Pass,A
+STU0232,Female,3.5,67.2,59.8,76.5,13,7.9,Yes,Yes,Yes,Bachelor's,80.7,Pass,A
+STU0233,Male,3.6,82.8,66.7,79.3,3,6.9,No,Yes,No,High School,60.7,Pass,C
+STU0234,Male,4.4,87.9,60.1,79.3,7,5.9,No,No,Yes,Bachelor's,69.8,Pass,C
+STU0235,Male,4.2,85.5,65.3,76.1,7,5.9,Yes,Yes,Yes,High School,69.9,Pass,C
+STU0236,Male,7.1,84.8,92.7,100.0,12,6.1,Yes,No,Yes,High School,95.2,Pass,A+
+STU0237,Female,7.2,88.1,71.6,76.6,10,7.2,No,Yes,No,High School,76.4,Pass,B
+STU0238,Male,3.3,83.6,75.4,63.8,10,7.5,No,Yes,Yes,Bachelor's,67.7,Pass,C
+STU0239,Female,2.2,62.9,48.9,35.7,3,5.3,No,Yes,Yes,High School,39.2,Fail,F
+STU0240,Female,2.5,66.1,42.0,64.4,10,6.3,No,Yes,Yes,High School,56.4,Pass,D
+STU0241,Male,4.4,72.1,77.6,70.5,10,7.2,No,Yes,No,Master's,80.3,Pass,A
+STU0242,Male,7.4,91.2,73.7,87.1,8,5.9,No,Yes,No,Bachelor's,83.4,Pass,A
+STU0243,Female,3.8,67.8,56.2,44.0,2,7.4,No,Yes,No,Bachelor's,57.3,Pass,D
+STU0244,Male,5.2,64.6,57.8,67.9,5,6.5,No,Yes,Yes,High School,64.2,Pass,C
+STU0245,Male,3.7,79.1,55.5,76.9,9,6.1,No,Yes,Yes,Bachelor's,69.2,Pass,C
+STU0246,Male,3.1,71.3,68.2,57.6,0,7.0,Yes,Yes,No,High School,61.1,Pass,C
+STU0247,Male,4.0,92.8,66.3,87.2,6,7.4,No,Yes,Yes,Bachelor's,76.8,Pass,B
+STU0248,Female,6.0,82.4,82.9,76.0,8,5.9,Yes,Yes,No,High School,90.9,Pass,A+
+STU0249,Female,6.8,87.6,94.3,89.1,15,6.6,Yes,Yes,No,Master's,100.0,Pass,A+
+STU0250,Female,6.5,78.9,78.2,87.4,14,7.4,No,Yes,Yes,PhD,91.4,Pass,A+
+STU0251,Male,4.0,73.9,58.6,83.6,11,6.0,Yes,Yes,No,High School,70.4,Pass,B
+STU0252,Male,2.7,67.8,44.5,65.1,5,5.0,Yes,Yes,No,High School,46.7,Pass,D
+STU0253,Female,4.5,79.9,62.9,66.7,7,5.1,Yes,Yes,Yes,High School,63.3,Pass,C
+STU0254,Female,5.6,79.7,55.6,73.0,11,6.4,No,Yes,No,Bachelor's,71.6,Pass,B
+STU0255,Female,0.5,56.2,34.8,62.2,0,5.4,No,No,Yes,High School,22.7,Fail,F
+STU0256,Male,4.6,72.0,64.5,61.3,1,6.5,Yes,Yes,No,Master's,67.3,Pass,C
+STU0257,Male,3.7,94.5,65.2,68.9,7,8.8,Yes,No,Yes,Master's,70.6,Pass,B
+STU0258,Female,3.2,72.7,57.6,70.3,4,5.3,No,Yes,Yes,Master's,59.4,Pass,D
+STU0259,Female,1.7,71.5,70.1,69.7,5,6.6,No,Yes,No,Bachelor's,65.4,Pass,C
+STU0260,Male,3.2,97.8,60.0,57.6,5,9.4,Yes,Yes,Yes,PhD,69.3,Pass,C
+STU0261,Female,7.0,91.0,86.8,65.5,12,7.4,No,Yes,Yes,High School,78.1,Pass,B
+STU0262,Male,6.5,70.7,71.1,83.8,12,6.5,No,No,No,Bachelor's,79.8,Pass,B
+STU0263,Female,0.9,56.0,36.9,56.7,0,6.7,Yes,Yes,Yes,Bachelor's,41.1,Fail,F
+STU0264,Female,6.5,72.1,67.1,58.7,9,7.4,No,Yes,Yes,PhD,72.1,Pass,B
+STU0265,Male,5.6,96.4,86.2,88.2,10,8.9,No,Yes,Yes,Bachelor's,93.1,Pass,A+
+STU0266,Female,3.4,61.9,34.0,71.9,2,6.3,No,Yes,Yes,Master's,42.2,Fail,F
+STU0267,Female,3.7,74.2,63.2,79.4,5,6.0,No,Yes,Yes,High School,69.4,Pass,C
+STU0268,Female,5.6,100.0,82.8,83.6,12,5.3,No,Yes,No,PhD,87.3,Pass,A
+STU0269,Female,2.2,72.4,50.3,54.6,11,7.0,No,Yes,No,Bachelor's,46.6,Pass,D
+STU0270,Female,1.1,79.0,62.2,67.1,4,5.3,No,No,Yes,Bachelor's,51.7,Pass,D
+STU0271,Female,4.4,72.1,56.1,68.5,5,6.4,No,Yes,No,PhD,63.2,Pass,C
+STU0272,Female,5.4,89.3,86.6,88.5,10,5.9,No,Yes,No,Bachelor's,82.8,Pass,A
+STU0273,Female,2.9,79.4,59.3,68.4,8,8.1,No,Yes,No,Bachelor's,61.5,Pass,C
+STU0274,Male,2.5,84.3,55.2,59.2,8,6.3,No,No,No,Bachelor's,57.9,Pass,D
+STU0275,Male,5.7,92.5,90.2,90.8,14,7.4,Yes,No,No,High School,91.3,Pass,A+
+STU0276,Female,7.7,100.0,80.2,91.8,13,5.1,Yes,Yes,No,Bachelor's,80.7,Pass,A
+STU0277,Female,6.2,82.6,49.7,75.3,10,7.1,No,Yes,No,High School,74.8,Pass,B
+STU0278,Female,0.8,67.4,49.4,62.4,5,5.5,No,Yes,No,High School,40.2,Fail,F
+STU0279,Male,4.3,83.9,54.6,94.3,9,6.4,Yes,No,Yes,Master's,70.8,Pass,B
+STU0280,Male,1.8,69.1,53.4,57.7,2,9.4,No,Yes,Yes,Bachelor's,42.9,Fail,F
+STU0281,Female,2.8,49.0,37.6,69.6,3,8.0,Yes,Yes,No,Bachelor's,53.5,Pass,D
+STU0282,Female,4.6,77.8,59.3,67.3,5,6.8,Yes,Yes,Yes,Bachelor's,63.9,Pass,C
+STU0283,Female,1.2,62.1,56.5,68.0,0,9.5,No,Yes,Yes,Bachelor's,46.5,Pass,D
+STU0284,Female,6.5,91.9,75.3,100.0,13,5.8,Yes,Yes,Yes,Bachelor's,87.8,Pass,A
+STU0285,Male,3.7,80.9,71.0,71.0,2,8.2,No,Yes,Yes,PhD,69.9,Pass,C
+STU0286,Female,5.4,74.0,75.2,87.7,9,5.1,Yes,Yes,No,PhD,73.7,Pass,B
+STU0287,Female,4.1,78.7,65.6,73.9,2,6.6,No,No,No,Bachelor's,60.8,Pass,C
+STU0288,Female,2.7,65.8,41.2,49.2,0,5.4,Yes,Yes,Yes,Bachelor's,45.5,Pass,D
+STU0289,Male,0.5,63.0,36.2,53.9,0,7.2,No,Yes,Yes,Bachelor's,37.0,Fail,F
+STU0290,Female,5.5,77.5,65.4,95.2,11,7.0,No,Yes,Yes,Bachelor's,75.5,Pass,B
+STU0291,Male,10.0,100.0,94.4,100.0,18,6.5,Yes,No,Yes,Bachelor's,100.0,Pass,A+
+STU0292,Female,7.2,88.9,71.2,75.6,12,8.2,Yes,Yes,No,Bachelor's,91.5,Pass,A+
+STU0293,Male,1.3,70.3,51.7,64.8,3,6.2,Yes,Yes,No,Bachelor's,44.2,Fail,F
+STU0294,Female,3.1,69.6,54.7,70.5,3,7.3,No,Yes,No,Bachelor's,58.8,Pass,D
+STU0295,Male,1.1,60.1,47.5,55.0,0,7.8,No,Yes,No,Bachelor's,37.8,Fail,F
+STU0296,Male,9.5,100.0,98.0,100.0,20,5.2,No,Yes,No,Bachelor's,97.6,Pass,A+
+STU0297,Male,4.3,87.9,51.7,75.4,0,6.0,No,Yes,No,High School,59.0,Pass,D
+STU0298,Male,5.9,100.0,83.5,91.4,14,7.0,No,Yes,No,High School,88.5,Pass,A
+STU0299,Male,6.1,91.8,80.7,99.7,11,7.6,No,Yes,Yes,Master's,86.5,Pass,A
+STU0300,Male,0.5,61.8,37.4,49.8,0,8.5,No,Yes,Yes,Bachelor's,41.3,Fail,F
+STU0301,Male,1.7,68.1,68.1,73.5,0,6.7,No,No,No,High School,58.3,Pass,D
+STU0302,Female,3.4,69.7,57.5,51.0,3,6.5,No,Yes,Yes,Bachelor's,47.9,Pass,D
+STU0303,Male,5.4,82.7,51.6,71.9,8,5.9,No,Yes,Yes,Master's,60.4,Pass,C
+STU0304,Male,1.2,67.4,61.5,76.6,7,7.3,Yes,Yes,No,High School,63.7,Pass,C
+STU0305,Male,7.7,100.0,98.0,100.0,19,6.6,Yes,Yes,No,Master's,100.0,Pass,A+
+STU0306,Female,4.3,71.8,51.8,59.5,1,6.6,Yes,Yes,Yes,PhD,72.0,Pass,B
+STU0307,Female,2.3,80.4,52.7,61.8,4,6.8,No,Yes,Yes,Bachelor's,61.4,Pass,C
+STU0308,Male,5.4,80.3,87.6,86.7,13,7.5,Yes,Yes,Yes,Bachelor's,95.5,Pass,A+
+STU0309,Female,4.3,83.9,55.1,68.0,4,6.3,No,Yes,No,High School,55.8,Pass,D
+STU0310,Female,6.9,77.5,75.6,78.8,10,6.0,No,No,Yes,PhD,83.6,Pass,A
+STU0311,Female,2.4,61.6,51.5,71.5,2,7.4,No,No,No,Bachelor's,44.4,Fail,F
+STU0312,Female,4.1,74.3,70.0,69.0,6,4.0,No,Yes,No,PhD,65.7,Pass,C
+STU0313,Female,6.2,77.7,87.5,62.7,19,6.2,Yes,Yes,No,Bachelor's,94.5,Pass,A+
+STU0314,Female,2.7,85.3,69.5,59.4,5,5.6,No,Yes,No,High School,57.0,Pass,D
+STU0315,Female,4.6,75.4,66.0,78.8,10,8.3,Yes,Yes,Yes,High School,80.3,Pass,A
+STU0316,Female,5.4,85.6,90.4,67.5,10,6.4,No,Yes,Yes,Bachelor's,98.0,Pass,A+
+STU0317,Female,5.3,97.5,70.5,79.9,12,6.3,No,Yes,No,Bachelor's,80.7,Pass,A
+STU0318,Male,5.6,77.1,68.7,64.0,11,6.8,No,Yes,Yes,High School,77.3,Pass,B
+STU0319,Female,3.4,65.9,39.3,80.8,1,6.2,No,Yes,Yes,Master's,50.6,Pass,D
+STU0320,Male,2.3,61.2,45.5,87.0,3,6.4,No,No,Yes,Master's,52.8,Pass,D
+STU0321,Male,4.1,82.8,62.0,61.7,4,7.0,No,Yes,Yes,Bachelor's,59.4,Pass,D
+STU0322,Female,6.8,92.4,74.5,84.7,7,6.4,No,Yes,Yes,Bachelor's,82.9,Pass,A
+STU0323,Female,2.3,76.1,41.1,56.5,7,6.4,No,Yes,No,High School,49.9,Pass,D
+STU0324,Male,3.2,73.1,56.6,62.3,2,5.7,Yes,Yes,No,Master's,69.7,Pass,C
+STU0325,Male,2.3,65.5,41.1,79.6,0,5.6,Yes,Yes,No,Bachelor's,39.0,Fail,F
+STU0326,Male,1.9,56.4,53.4,52.9,6,7.0,No,No,No,Master's,49.5,Pass,D
+STU0327,Male,1.4,63.6,53.5,62.6,1,7.3,Yes,Yes,Yes,Bachelor's,60.7,Pass,C
+STU0328,Male,4.3,77.5,39.2,55.3,3,5.3,No,Yes,No,Bachelor's,46.9,Pass,D
+STU0329,Male,1.7,71.1,49.6,72.7,7,7.8,No,Yes,No,High School,53.1,Pass,D
+STU0330,Female,5.2,71.7,53.9,41.3,7,7.8,No,Yes,Yes,High School,56.3,Pass,D
+STU0331,Male,1.5,62.4,55.9,54.1,0,8.0,Yes,Yes,No,Master's,48.9,Pass,D
+STU0332,Female,3.8,77.6,67.3,75.0,4,7.2,No,Yes,Yes,Bachelor's,60.4,Pass,C
+STU0333,Male,7.0,80.7,75.5,79.2,7,7.6,Yes,No,Yes,Bachelor's,79.7,Pass,B
+STU0334,Male,4.9,76.8,64.5,80.8,6,9.4,No,Yes,Yes,PhD,66.3,Pass,C
+STU0335,Female,3.9,70.7,50.3,82.4,7,6.6,No,Yes,Yes,PhD,67.2,Pass,C
+STU0336,Male,6.1,78.6,62.1,68.1,11,5.7,Yes,Yes,Yes,Master's,73.1,Pass,B
+STU0337,Female,2.8,57.7,57.5,86.8,2,5.1,Yes,No,No,High School,48.3,Pass,D
+STU0338,Male,3.1,57.2,44.5,51.9,4,8.9,Yes,Yes,No,Bachelor's,48.8,Pass,D
+STU0339,Female,4.8,85.3,68.3,96.2,5,8.9,No,Yes,Yes,Master's,76.8,Pass,B
+STU0340,Male,6.7,89.5,84.9,87.5,13,5.8,No,Yes,No,Bachelor's,85.6,Pass,A
+STU0341,Female,4.0,75.1,74.4,72.4,9,6.1,Yes,Yes,Yes,High School,70.0,Pass,B
+STU0342,Male,7.7,97.8,69.4,84.7,19,6.5,Yes,Yes,No,Master's,96.4,Pass,A+
+STU0343,Male,1.1,55.8,32.4,53.1,0,8.3,No,Yes,Yes,Bachelor's,40.9,Fail,F
+STU0344,Male,6.1,96.9,74.0,89.6,10,5.4,Yes,Yes,Yes,Bachelor's,86.0,Pass,A
+STU0345,Male,5.9,83.2,86.3,71.6,10,4.6,No,Yes,No,PhD,75.4,Pass,B
+STU0346,Male,5.6,82.4,84.8,81.7,10,9.4,No,Yes,No,Bachelor's,80.9,Pass,A
+STU0347,Male,4.3,82.0,64.7,69.1,9,7.3,No,No,No,Bachelor's,59.3,Pass,D
+STU0348,Female,4.2,68.3,69.4,62.2,7,7.4,No,No,No,Bachelor's,65.9,Pass,C
+STU0349,Male,5.2,82.5,51.4,66.5,4,6.7,No,Yes,No,Bachelor's,61.3,Pass,C
+STU0350,Female,3.7,72.2,61.2,63.6,2,7.4,No,Yes,Yes,High School,56.1,Pass,D
+STU0351,Male,3.6,81.7,60.5,66.3,6,5.2,Yes,Yes,Yes,Master's,62.9,Pass,C
+STU0352,Female,5.4,84.4,79.1,87.0,15,5.9,Yes,No,Yes,Master's,86.7,Pass,A
+STU0353,Male,3.4,72.8,45.1,62.9,2,7.0,No,Yes,Yes,High School,58.2,Pass,D
+STU0354,Male,3.3,63.0,58.8,88.0,7,4.3,Yes,Yes,Yes,High School,61.2,Pass,C
+STU0355,Female,9.7,100.0,96.0,78.9,20,6.6,No,Yes,No,Master's,100.0,Pass,A+
+STU0356,Male,3.1,73.9,54.1,71.9,5,6.5,No,Yes,Yes,High School,56.4,Pass,D
+STU0357,Male,3.5,84.0,57.7,70.8,3,6.6,No,Yes,No,Bachelor's,60.6,Pass,C
+STU0358,Male,2.8,81.6,48.6,72.9,4,6.3,Yes,Yes,No,Bachelor's,65.1,Pass,C
+STU0359,Female,2.7,77.5,66.8,79.6,10,5.8,No,No,No,Bachelor's,66.1,Pass,C
+STU0360,Male,1.7,81.7,55.3,61.3,4,4.8,No,Yes,No,High School,46.8,Pass,D
+STU0361,Male,3.2,72.1,61.9,72.0,8,7.1,Yes,No,Yes,Bachelor's,71.5,Pass,B
+STU0362,Female,7.0,99.3,67.9,79.1,11,6.6,No,Yes,Yes,Bachelor's,81.1,Pass,A
+STU0363,Female,3.2,63.0,46.4,73.1,4,5.3,No,Yes,No,Bachelor's,56.4,Pass,D
+STU0364,Female,4.5,87.9,76.2,61.1,9,7.0,No,No,No,High School,73.2,Pass,B
+STU0365,Male,7.1,71.8,90.4,94.4,12,6.6,No,Yes,Yes,Bachelor's,86.9,Pass,A
+STU0366,Female,8.0,85.3,83.2,90.1,17,6.4,Yes,Yes,Yes,Bachelor's,96.9,Pass,A+
+STU0367,Male,6.3,87.4,65.8,75.3,3,4.4,No,Yes,No,High School,66.4,Pass,C
+STU0368,Male,7.3,98.6,98.0,100.0,19,7.7,No,Yes,No,High School,100.0,Pass,A+
+STU0369,Female,4.9,90.9,66.7,81.0,10,5.5,Yes,Yes,Yes,High School,81.4,Pass,A
+STU0370,Male,7.4,94.7,84.3,97.1,7,7.0,No,Yes,Yes,Bachelor's,88.0,Pass,A
+STU0371,Male,3.4,65.7,54.9,98.6,6,6.0,Yes,Yes,No,High School,59.8,Pass,D
+STU0372,Female,3.7,68.4,56.4,84.3,4,6.5,Yes,Yes,Yes,PhD,73.3,Pass,B
+STU0373,Female,7.2,91.5,83.0,85.1,13,8.2,No,Yes,No,Bachelor's,86.5,Pass,A
+STU0374,Female,8.0,91.5,84.3,100.0,20,7.5,Yes,Yes,Yes,Master's,100.0,Pass,A+
+STU0375,Female,5.3,90.7,92.7,93.1,15,8.2,No,Yes,No,PhD,100.0,Pass,A+
+STU0376,Female,5.6,87.8,73.0,73.4,12,7.3,Yes,Yes,Yes,High School,80.2,Pass,A
+STU0377,Male,3.9,65.5,51.6,52.5,5,7.4,No,No,Yes,Bachelor's,55.6,Pass,D
+STU0378,Female,3.1,92.6,72.0,73.8,7,4.9,Yes,Yes,No,Master's,69.1,Pass,C
+STU0379,Female,2.5,59.2,41.6,69.8,8,6.5,No,Yes,Yes,Bachelor's,54.6,Pass,D
+STU0380,Male,0.5,69.8,43.4,39.0,2,6.6,Yes,Yes,No,Bachelor's,51.2,Pass,D
+STU0381,Male,3.0,68.8,66.7,65.3,4,8.3,No,No,Yes,Bachelor's,59.8,Pass,D
+STU0382,Male,4.1,82.3,56.1,82.9,4,6.3,Yes,Yes,No,High School,69.3,Pass,C
+STU0383,Male,6.1,98.4,79.1,85.0,13,7.2,Yes,Yes,No,Bachelor's,93.6,Pass,A+
+STU0384,Female,4.4,91.2,69.2,91.9,8,7.2,No,Yes,No,PhD,82.0,Pass,A
+STU0385,Female,3.9,78.0,70.1,62.6,4,8.2,No,Yes,Yes,PhD,71.4,Pass,B
+STU0386,Male,2.9,72.2,51.6,87.9,4,6.7,No,Yes,No,High School,53.5,Pass,D
+STU0387,Male,2.3,76.4,61.7,53.2,4,7.9,Yes,No,No,Master's,64.2,Pass,C
+STU0388,Male,2.8,59.3,57.0,40.4,3,4.9,Yes,Yes,No,High School,44.8,Fail,F
+STU0389,Female,3.2,65.7,31.1,57.9,2,5.0,No,Yes,Yes,Master's,36.1,Fail,F
+STU0390,Male,5.1,100.0,70.5,69.7,8,4.3,No,Yes,Yes,High School,71.5,Pass,B
+STU0391,Male,2.9,73.3,59.4,65.5,6,7.8,Yes,Yes,Yes,PhD,70.8,Pass,B
+STU0392,Female,5.9,92.8,80.3,83.2,10,7.7,No,Yes,No,Master's,87.3,Pass,A
+STU0393,Male,2.7,88.4,76.8,75.5,7,7.9,No,Yes,No,High School,79.9,Pass,B
+STU0394,Male,4.2,61.7,80.9,61.6,4,6.1,No,Yes,Yes,High School,57.7,Pass,D
+STU0395,Female,9.6,98.0,85.1,95.7,18,6.3,Yes,Yes,No,Master's,100.0,Pass,A+
+STU0396,Female,3.1,62.5,64.7,63.8,3,6.8,No,No,No,High School,51.3,Pass,D
+STU0397,Male,1.5,53.5,37.1,66.3,4,8.6,Yes,Yes,Yes,Bachelor's,47.4,Pass,D
+STU0398,Female,5.5,99.1,59.2,76.2,14,8.8,No,Yes,Yes,Master's,77.9,Pass,B
+STU0399,Female,6.0,76.4,59.6,65.8,6,7.8,Yes,Yes,No,Bachelor's,67.7,Pass,C
+STU0400,Female,5.1,70.8,67.1,56.5,0,7.3,No,Yes,No,Bachelor's,71.0,Pass,B
+STU0401,Female,3.6,100.0,87.1,83.6,14,8.4,No,Yes,Yes,Bachelor's,100.0,Pass,A+
+STU0402,Male,3.0,56.3,49.2,48.4,1,6.6,No,Yes,No,High School,44.8,Fail,F
+STU0403,Male,8.6,87.0,74.1,74.0,10,6.5,Yes,Yes,No,PhD,91.6,Pass,A+
+STU0404,Female,3.8,79.7,49.7,71.8,2,6.8,Yes,No,No,High School,58.7,Pass,D
+STU0405,Male,3.7,84.1,71.1,60.9,7,5.8,No,Yes,No,High School,75.5,Pass,B
+STU0406,Male,5.0,69.5,74.7,92.1,13,6.7,No,Yes,No,High School,67.7,Pass,C
+STU0407,Female,2.8,82.1,72.6,74.6,7,5.6,No,Yes,No,PhD,72.8,Pass,B
+STU0408,Male,4.8,69.1,46.6,68.9,9,8.1,No,Yes,Yes,High School,57.5,Pass,D
+STU0409,Female,1.7,79.1,57.9,52.4,4,7.5,No,Yes,No,Master's,46.0,Pass,D
+STU0410,Male,5.6,83.2,70.7,91.2,10,8.5,Yes,No,Yes,Master's,82.2,Pass,A
+STU0411,Male,5.3,100.0,88.6,88.2,11,5.0,No,Yes,No,Master's,96.4,Pass,A+
+STU0412,Male,4.0,95.4,67.1,69.8,10,9.1,Yes,No,Yes,PhD,75.4,Pass,B
+STU0413,Female,5.2,66.7,69.7,72.7,8,5.1,No,Yes,No,Master's,71.7,Pass,B
+STU0414,Male,4.8,80.3,65.1,60.9,11,5.5,Yes,Yes,Yes,PhD,82.5,Pass,A
+STU0415,Female,6.6,100.0,95.3,79.4,15,6.2,Yes,Yes,Yes,High School,99.4,Pass,A+
+STU0416,Female,2.6,68.4,67.4,59.5,6,8.4,No,Yes,Yes,Master's,66.2,Pass,C
+STU0417,Female,3.4,89.4,70.5,85.0,12,7.2,No,Yes,No,Bachelor's,70.1,Pass,B
+STU0418,Male,1.3,64.3,50.4,61.9,1,6.6,Yes,Yes,No,Bachelor's,46.5,Pass,D
+STU0419,Female,4.3,75.9,61.5,84.5,4,6.0,Yes,Yes,Yes,Master's,76.8,Pass,B
+STU0420,Male,6.5,88.1,70.3,74.6,9,5.3,No,No,No,PhD,75.3,Pass,B
+STU0421,Male,3.9,80.9,63.9,81.6,7,8.2,Yes,Yes,No,Master's,78.1,Pass,B
+STU0422,Female,5.5,76.4,67.7,71.1,9,7.8,Yes,Yes,Yes,Bachelor's,80.0,Pass,A
+STU0423,Female,2.0,62.3,46.5,53.8,6,8.5,No,Yes,No,Bachelor's,60.8,Pass,C
+STU0424,Female,5.2,83.2,81.0,86.8,7,7.4,Yes,Yes,Yes,Bachelor's,84.8,Pass,A
+STU0425,Male,4.2,86.0,79.2,81.1,8,4.0,No,No,Yes,Bachelor's,72.8,Pass,B
+STU0426,Male,7.7,96.7,74.3,86.3,14,5.5,No,Yes,No,Bachelor's,86.2,Pass,A
+STU0427,Female,9.8,100.0,97.4,100.0,20,7.4,Yes,Yes,Yes,High School,100.0,Pass,A+
+STU0428,Male,1.7,76.1,48.9,67.3,3,6.5,Yes,Yes,No,High School,47.3,Pass,D
+STU0429,Female,3.3,59.2,64.5,68.2,4,6.3,Yes,Yes,No,Master's,66.5,Pass,C
+STU0430,Male,7.9,90.4,80.5,87.9,10,5.6,Yes,Yes,No,Bachelor's,86.5,Pass,A
+STU0431,Male,3.0,78.5,69.4,62.6,9,8.0,Yes,No,No,PhD,74.8,Pass,B
+STU0432,Male,3.7,62.7,41.8,67.1,4,7.4,No,Yes,No,Bachelor's,59.6,Pass,D
+STU0433,Male,4.6,84.2,54.9,60.3,3,7.5,No,Yes,No,High School,63.5,Pass,C
+STU0434,Male,5.0,83.6,78.5,69.0,8,6.2,No,Yes,Yes,High School,82.7,Pass,A
+STU0435,Female,4.8,79.4,56.4,71.9,11,7.1,No,Yes,Yes,High School,66.3,Pass,C
+STU0436,Female,6.8,79.7,63.2,87.7,7,5.4,No,No,No,PhD,67.0,Pass,C
+STU0437,Female,8.6,95.6,87.0,93.8,12,6.8,No,Yes,Yes,High School,94.8,Pass,A+
+STU0438,Female,5.1,76.0,77.7,75.9,14,4.0,Yes,Yes,Yes,Bachelor's,72.5,Pass,B
+STU0439,Male,5.2,88.8,59.1,79.4,12,5.1,Yes,Yes,Yes,PhD,76.3,Pass,B
+STU0440,Male,0.5,47.9,54.2,58.6,0,6.5,Yes,Yes,No,PhD,40.6,Fail,F
+STU0441,Male,6.0,81.6,74.4,56.2,11,9.5,Yes,No,Yes,High School,80.6,Pass,A
+STU0442,Female,3.1,60.3,75.2,83.7,7,4.8,Yes,Yes,Yes,High School,62.7,Pass,C
+STU0443,Male,1.8,52.2,42.4,39.3,0,5.5,No,Yes,Yes,High School,41.3,Fail,F
+STU0444,Female,3.5,83.3,40.1,53.8,7,7.1,No,Yes,Yes,High School,55.7,Pass,D
+STU0445,Female,2.3,74.2,57.5,58.6,6,8.9,Yes,Yes,No,High School,62.1,Pass,C
+STU0446,Male,4.6,89.6,60.1,96.8,11,7.1,No,Yes,Yes,Bachelor's,81.6,Pass,A
+STU0447,Male,10.0,100.0,96.2,100.0,14,7.7,No,Yes,No,Master's,100.0,Pass,A+
+STU0448,Male,6.7,100.0,87.9,100.0,19,6.5,No,Yes,No,Bachelor's,100.0,Pass,A+
+STU0449,Female,2.4,64.3,54.2,67.8,2,6.3,No,Yes,Yes,Bachelor's,64.1,Pass,C
+STU0450,Male,6.4,78.5,66.9,64.3,8,7.0,Yes,Yes,No,High School,77.0,Pass,B
+STU0451,Female,5.3,93.8,79.2,81.9,9,6.1,No,Yes,No,Master's,88.8,Pass,A
+STU0452,Male,6.9,87.4,62.8,77.8,13,7.7,No,Yes,No,Bachelor's,84.1,Pass,A
+STU0453,Male,5.0,100.0,88.7,70.4,10,5.1,No,Yes,Yes,Master's,86.4,Pass,A
+STU0454,Female,4.2,77.4,86.2,77.5,7,7.9,No,Yes,Yes,PhD,85.4,Pass,A
+STU0455,Female,3.8,100.0,94.9,79.3,13,6.9,No,Yes,No,Bachelor's,95.3,Pass,A+
+STU0456,Female,3.3,83.0,84.8,87.6,9,6.7,Yes,Yes,No,High School,86.9,Pass,A
+STU0457,Male,0.5,72.6,45.5,38.5,0,5.0,Yes,Yes,No,High School,25.8,Fail,F
+STU0458,Female,5.8,100.0,85.2,83.9,9,5.8,No,Yes,No,Bachelor's,87.4,Pass,A
+STU0459,Male,3.4,74.7,71.1,69.0,10,8.3,Yes,Yes,Yes,PhD,78.6,Pass,B
+STU0460,Male,6.5,81.5,58.2,77.7,10,6.7,No,Yes,No,Bachelor's,71.8,Pass,B
+STU0461,Male,5.8,81.7,91.5,88.4,7,7.2,No,No,Yes,Master's,94.9,Pass,A+
+STU0462,Female,4.1,69.4,75.4,63.8,10,5.9,No,Yes,No,Bachelor's,67.2,Pass,C
+STU0463,Male,3.2,82.6,64.0,74.4,5,6.9,Yes,Yes,Yes,High School,62.9,Pass,C
+STU0464,Female,5.3,79.8,56.8,75.4,13,5.3,No,Yes,Yes,Bachelor's,73.3,Pass,B
+STU0465,Male,0.5,55.1,31.2,45.0,0,7.0,Yes,Yes,No,Bachelor's,25.6,Fail,F
+STU0466,Male,2.6,78.3,44.8,64.8,4,7.3,Yes,Yes,No,Bachelor's,48.6,Pass,D
+STU0467,Male,5.1,60.1,66.6,70.4,4,7.3,Yes,No,No,Bachelor's,72.4,Pass,B
+STU0468,Male,3.1,77.0,35.9,55.9,0,5.9,No,Yes,Yes,High School,44.8,Fail,F
+STU0469,Female,5.8,89.5,84.4,87.4,11,6.5,No,Yes,Yes,Master's,93.1,Pass,A+
+STU0470,Female,5.8,89.6,65.0,78.5,15,7.5,Yes,Yes,No,High School,81.4,Pass,A
+STU0471,Female,4.2,82.7,51.6,67.7,7,6.7,No,Yes,Yes,PhD,61.1,Pass,C
+STU0472,Female,4.0,84.3,59.7,85.7,3,6.6,Yes,No,Yes,High School,61.3,Pass,C
+STU0473,Female,3.4,77.6,62.8,78.1,1,9.1,No,Yes,No,High School,57.9,Pass,D
+STU0474,Female,8.6,78.1,89.5,87.6,9,5.8,Yes,Yes,Yes,Bachelor's,85.2,Pass,A
+STU0475,Female,2.2,67.9,40.9,65.1,1,8.1,No,Yes,No,Bachelor's,49.1,Pass,D
+STU0476,Female,6.5,84.6,61.7,69.5,8,5.6,No,Yes,Yes,Bachelor's,68.6,Pass,C
+STU0477,Female,5.1,78.2,54.4,77.5,9,7.7,No,Yes,No,Bachelor's,70.5,Pass,B
+STU0478,Male,2.8,61.6,22.6,54.7,0,7.7,Yes,Yes,No,PhD,45.3,Pass,D
+STU0479,Male,5.2,76.9,80.5,63.7,8,6.3,No,Yes,No,Bachelor's,78.6,Pass,B
+STU0480,Female,5.3,66.5,79.2,77.8,10,5.5,No,No,No,Bachelor's,74.5,Pass,B
+STU0481,Female,2.8,79.3,60.9,64.6,10,4.6,No,Yes,Yes,Bachelor's,56.4,Pass,D
+STU0482,Female,5.1,71.7,53.4,69.4,1,6.2,No,Yes,No,High School,57.8,Pass,D
+STU0483,Male,7.2,82.4,68.3,76.7,8,7.5,No,Yes,No,Bachelor's,79.7,Pass,B
+STU0484,Female,6.4,93.6,95.6,100.0,12,5.7,Yes,Yes,No,High School,83.1,Pass,A
+STU0485,Female,3.8,84.6,55.5,64.3,6,7.0,No,Yes,No,Bachelor's,68.2,Pass,C
+STU0486,Female,3.8,79.0,68.4,54.2,4,5.2,Yes,Yes,No,High School,62.8,Pass,C
+STU0487,Female,6.4,98.4,88.8,76.5,19,6.6,No,Yes,No,PhD,100.0,Pass,A+
+STU0488,Female,6.0,74.3,56.6,82.5,8,5.6,Yes,Yes,No,Bachelor's,63.6,Pass,C
+STU0489,Male,5.1,97.3,80.2,100.0,12,6.8,Yes,Yes,Yes,Master's,94.5,Pass,A+
+STU0490,Male,2.8,85.8,64.0,63.7,10,6.3,No,Yes,No,Bachelor's,62.3,Pass,C
+STU0491,Male,9.0,100.0,83.0,100.0,17,5.5,No,No,No,High School,94.9,Pass,A+
+STU0492,Male,6.1,93.3,79.1,91.0,12,6.1,No,Yes,Yes,Master's,82.3,Pass,A
+STU0493,Male,7.8,93.1,69.7,83.1,9,5.8,No,Yes,No,Bachelor's,75.3,Pass,B
+STU0494,Female,3.4,64.7,63.0,69.0,2,5.4,Yes,No,No,Master's,61.7,Pass,C
+STU0495,Male,3.5,64.8,68.0,70.0,3,8.1,Yes,No,Yes,Bachelor's,63.1,Pass,C
+STU0496,Male,3.3,74.9,61.7,81.0,13,6.5,Yes,Yes,No,Bachelor's,69.8,Pass,C
+STU0497,Female,5.6,82.0,83.8,87.3,13,4.4,No,Yes,No,Master's,83.3,Pass,A
+STU0498,Male,1.5,63.4,43.8,60.4,5,6.2,No,Yes,No,Bachelor's,50.9,Pass,D
+STU0499,Female,4.8,62.0,57.8,71.7,4,8.0,No,Yes,Yes,Bachelor's,67.4,Pass,C
+STU0500,Male,4.3,65.6,61.8,92.4,9,6.0,No,Yes,No,Bachelor's,72.7,Pass,B
+STU0501,Male,5.5,86.3,93.1,86.2,7,8.6,Yes,Yes,Yes,Bachelor's,90.7,Pass,A+
+STU0502,Male,5.3,89.1,62.2,93.4,7,5.9,No,Yes,No,PhD,75.3,Pass,B
+STU0503,Male,2.0,61.8,52.2,69.6,1,7.5,No,No,Yes,Bachelor's,46.9,Pass,D
+STU0504,Female,4.4,74.1,69.7,72.9,11,8.1,No,No,No,Bachelor's,73.2,Pass,B
+STU0505,Male,3.0,74.7,59.2,74.6,12,7.4,Yes,Yes,No,Master's,71.4,Pass,B
+STU0506,Male,7.0,100.0,83.3,99.9,13,5.3,No,Yes,No,Bachelor's,87.3,Pass,A
+STU0507,Female,8.9,95.6,87.3,100.0,13,5.8,No,No,No,Master's,97.2,Pass,A+
+STU0508,Male,4.7,75.3,53.3,69.8,0,8.2,Yes,No,No,Bachelor's,67.1,Pass,C
+STU0509,Female,1.6,71.9,69.9,58.8,4,6.0,No,Yes,No,High School,58.1,Pass,D
+STU0510,Female,2.1,55.2,54.3,66.6,3,8.0,Yes,Yes,Yes,Master's,68.0,Pass,C
+STU0511,Female,4.5,75.9,73.0,72.3,9,6.4,No,Yes,No,High School,68.5,Pass,C
+STU0512,Male,6.3,84.8,81.6,86.6,16,7.1,No,Yes,No,High School,79.2,Pass,B
+STU0513,Female,0.5,58.3,36.1,82.3,0,5.3,No,Yes,No,Bachelor's,35.6,Fail,F
+STU0514,Female,2.6,56.4,42.2,44.1,3,6.2,Yes,Yes,No,Master's,45.0,Pass,D
+STU0515,Female,3.1,72.4,43.5,75.4,2,5.9,Yes,Yes,No,Master's,55.4,Pass,D
+STU0516,Female,7.5,76.7,77.1,75.5,13,7.2,Yes,No,No,High School,74.8,Pass,B
+STU0517,Female,4.7,83.9,68.1,80.6,8,7.0,No,Yes,No,High School,68.9,Pass,C
+STU0518,Male,6.5,90.9,67.0,100.0,12,7.4,Yes,Yes,Yes,PhD,84.9,Pass,A
+STU0519,Female,3.9,93.4,80.0,71.3,11,6.3,No,Yes,No,High School,76.6,Pass,B
+STU0520,Male,0.5,50.5,29.1,46.1,0,5.8,Yes,Yes,No,High School,24.0,Fail,F
+STU0521,Male,6.9,93.0,87.9,88.3,15,7.1,Yes,Yes,No,High School,97.5,Pass,A+
+STU0522,Female,5.4,79.8,58.8,66.5,3,5.7,No,Yes,No,Bachelor's,69.0,Pass,C
+STU0523,Female,3.8,95.0,80.8,86.6,5,8.1,No,Yes,Yes,Master's,86.9,Pass,A
+STU0524,Male,2.4,52.3,43.5,55.6,1,6.8,No,Yes,Yes,Master's,38.9,Fail,F
+STU0525,Female,2.1,66.1,65.6,75.3,0,6.5,No,No,No,Master's,60.1,Pass,C
+STU0526,Female,4.2,100.0,68.0,62.2,6,7.4,No,Yes,Yes,High School,74.0,Pass,B
+STU0527,Male,7.0,90.6,87.5,70.4,12,6.8,No,No,Yes,Bachelor's,88.0,Pass,A
+STU0528,Male,1.4,44.8,43.2,54.4,4,5.0,No,No,Yes,Bachelor's,33.0,Fail,F
+STU0529,Male,3.9,72.9,49.6,57.8,7,5.7,Yes,No,No,High School,56.5,Pass,D
+STU0530,Female,1.0,42.0,55.4,74.1,4,8.1,No,Yes,No,High School,41.5,Fail,F
+STU0531,Male,3.9,83.1,68.0,61.2,9,7.0,No,Yes,Yes,High School,70.1,Pass,B
+STU0532,Male,7.9,98.4,85.5,77.9,11,5.0,Yes,Yes,Yes,High School,93.8,Pass,A+
+STU0533,Female,6.0,84.3,86.6,91.0,13,7.3,No,Yes,Yes,Bachelor's,88.5,Pass,A
+STU0534,Male,2.0,65.4,47.8,59.2,5,6.3,No,Yes,Yes,Master's,47.6,Pass,D
+STU0535,Female,5.0,94.1,67.4,66.8,14,5.9,No,No,No,High School,72.8,Pass,B
+STU0536,Female,3.6,72.9,82.8,100.0,9,5.6,Yes,Yes,No,Bachelor's,74.9,Pass,B
+STU0537,Male,0.5,47.0,37.5,44.1,0,8.0,No,Yes,Yes,Master's,24.3,Fail,F
+STU0538,Female,7.1,87.1,83.6,83.3,7,4.6,No,Yes,No,Master's,76.2,Pass,B
+STU0539,Female,5.3,81.6,74.5,80.9,10,5.9,Yes,Yes,Yes,Master's,91.6,Pass,A+
+STU0540,Male,6.7,79.2,74.5,85.7,2,7.0,No,Yes,Yes,Bachelor's,77.5,Pass,B
+STU0541,Male,2.4,54.8,51.6,66.3,7,8.7,Yes,Yes,No,Master's,59.5,Pass,D
+STU0542,Male,5.4,89.4,78.5,74.9,12,7.5,Yes,Yes,No,High School,75.3,Pass,B
+STU0543,Male,3.5,66.3,47.0,61.2,1,5.9,No,Yes,No,Bachelor's,52.2,Pass,D
+STU0544,Male,0.5,72.9,57.4,61.3,0,8.7,No,Yes,Yes,High School,45.1,Pass,D
+STU0545,Female,4.5,80.0,74.3,82.0,10,5.3,Yes,Yes,Yes,Bachelor's,74.5,Pass,B
+STU0546,Female,5.1,87.0,72.7,69.2,6,7.2,Yes,Yes,Yes,Bachelor's,81.7,Pass,A
+STU0547,Female,5.6,64.8,64.5,93.6,4,7.5,No,No,No,High School,67.1,Pass,C
+STU0548,Female,4.7,77.9,58.1,63.2,4,5.9,Yes,Yes,No,Master's,61.7,Pass,C
+STU0549,Male,2.6,72.6,63.2,70.6,6,7.7,No,Yes,Yes,High School,65.0,Pass,C
+STU0550,Female,7.4,91.3,95.0,76.9,15,6.3,Yes,Yes,No,High School,100.0,Pass,A+
+STU0551,Female,6.9,100.0,98.0,82.6,19,7.7,Yes,Yes,No,High School,100.0,Pass,A+
+STU0552,Female,0.8,53.5,42.7,47.0,3,4.8,No,Yes,No,Bachelor's,25.5,Fail,F
+STU0553,Female,4.9,92.7,70.4,68.1,9,7.3,Yes,Yes,Yes,High School,79.8,Pass,B
+STU0554,Male,2.4,77.4,43.4,58.3,5,6.4,No,No,No,Bachelor's,54.1,Pass,D
+STU0555,Female,7.9,99.8,79.9,80.1,12,8.2,Yes,Yes,Yes,High School,87.1,Pass,A
+STU0556,Female,3.4,61.4,55.3,72.9,0,6.8,No,Yes,No,Master's,60.5,Pass,C
+STU0557,Female,3.6,54.1,63.1,60.3,3,8.3,No,Yes,No,PhD,57.7,Pass,D
+STU0558,Female,4.8,83.5,65.3,62.7,4,7.5,No,Yes,No,Bachelor's,70.6,Pass,B
+STU0559,Male,5.7,81.6,56.5,73.3,7,6.8,Yes,Yes,No,Bachelor's,70.1,Pass,B
+STU0560,Female,5.8,78.0,78.6,90.0,7,7.8,No,Yes,No,Master's,80.2,Pass,A
+STU0561,Female,7.0,97.2,73.4,86.3,10,7.8,No,Yes,No,PhD,97.2,Pass,A+
+STU0562,Female,5.1,73.0,57.2,75.2,10,7.4,Yes,Yes,No,Bachelor's,66.4,Pass,C
+STU0563,Male,2.7,61.3,58.7,47.3,7,4.3,Yes,Yes,No,Master's,53.2,Pass,D
+STU0564,Male,7.0,93.8,89.1,74.3,7,5.8,No,Yes,Yes,Master's,97.2,Pass,A+
+STU0565,Male,4.0,68.3,65.3,60.4,3,8.5,Yes,Yes,No,Master's,71.5,Pass,B
+STU0566,Male,5.8,89.4,85.1,98.6,9,5.5,No,Yes,No,Bachelor's,77.7,Pass,B
+STU0567,Male,5.8,84.9,66.0,78.7,9,7.9,No,Yes,No,High School,68.4,Pass,C
+STU0568,Female,4.5,68.3,59.6,55.7,3,7.7,Yes,Yes,No,High School,59.1,Pass,D
+STU0569,Female,4.1,87.5,69.7,67.9,5,6.1,No,Yes,No,Bachelor's,70.8,Pass,B
+STU0570,Male,5.3,99.2,68.3,76.9,14,4.6,No,No,Yes,Bachelor's,73.7,Pass,B
+STU0571,Female,6.6,84.5,87.1,72.2,13,6.2,Yes,Yes,No,Bachelor's,84.4,Pass,A
+STU0572,Male,5.1,59.8,72.6,79.6,7,9.3,No,Yes,Yes,Bachelor's,65.3,Pass,C
+STU0573,Female,3.5,61.1,49.3,63.7,2,5.9,Yes,Yes,Yes,Bachelor's,51.3,Pass,D
+STU0574,Male,6.1,100.0,77.1,100.0,14,6.0,No,No,Yes,Master's,89.2,Pass,A
+STU0575,Male,3.3,55.9,55.9,77.6,3,5.8,No,Yes,Yes,High School,63.9,Pass,C
+STU0576,Female,3.2,67.7,52.2,79.9,3,8.3,Yes,Yes,Yes,High School,56.0,Pass,D
+STU0577,Male,4.0,84.5,72.4,83.9,7,6.6,No,Yes,No,Master's,72.2,Pass,B
+STU0578,Male,1.9,70.8,46.7,52.0,3,6.2,Yes,No,Yes,Master's,45.9,Pass,D
+STU0579,Male,6.3,87.6,76.3,93.5,13,8.5,No,Yes,No,PhD,93.1,Pass,A+
+STU0580,Female,4.5,78.2,61.6,75.3,12,7.6,Yes,No,Yes,Master's,77.5,Pass,B
+STU0581,Female,6.8,90.0,81.4,100.0,16,5.8,No,Yes,No,Master's,88.1,Pass,A
+STU0582,Male,6.9,90.9,70.2,88.4,13,5.5,No,No,No,High School,74.9,Pass,B
+STU0583,Female,5.4,78.2,65.7,78.6,6,8.2,No,Yes,Yes,Bachelor's,69.4,Pass,C
+STU0584,Female,2.4,74.5,38.2,63.9,5,6.9,No,Yes,No,High School,50.5,Pass,D
+STU0585,Male,5.1,72.5,62.0,92.7,9,5.1,No,Yes,No,Bachelor's,80.9,Pass,A
+STU0586,Male,3.0,69.0,57.7,50.3,11,4.8,No,Yes,No,PhD,59.9,Pass,D
+STU0587,Female,3.0,82.6,72.1,92.5,8,5.6,No,Yes,Yes,Bachelor's,72.0,Pass,B
+STU0588,Female,6.3,85.5,69.6,82.6,13,5.5,No,Yes,No,Bachelor's,74.8,Pass,B
+STU0589,Female,6.4,100.0,73.5,75.0,14,4.5,No,Yes,No,High School,67.8,Pass,C
+STU0590,Female,8.6,91.7,76.0,79.9,12,5.6,No,Yes,Yes,High School,87.2,Pass,A
+STU0591,Male,7.6,98.7,84.6,72.0,12,5.8,Yes,Yes,No,High School,93.4,Pass,A+
+STU0592,Female,4.9,78.9,65.6,80.4,8,6.4,No,No,Yes,High School,66.9,Pass,C
+STU0593,Female,3.9,76.8,54.1,59.8,7,8.8,No,Yes,No,PhD,70.5,Pass,B
+STU0594,Male,5.1,78.5,73.1,81.0,13,6.6,Yes,Yes,Yes,Bachelor's,85.1,Pass,A
+STU0595,Female,2.2,65.7,69.1,77.8,5,6.7,Yes,Yes,Yes,Master's,74.3,Pass,B
+STU0596,Female,2.0,85.0,64.6,63.5,4,7.5,No,No,No,Bachelor's,62.4,Pass,C
+STU0597,Male,1.5,69.2,34.1,57.7,0,6.6,No,Yes,No,High School,37.1,Fail,F
+STU0598,Male,2.9,60.3,54.1,52.0,0,7.4,Yes,Yes,No,High School,48.1,Pass,D
+STU0599,Male,1.9,79.2,83.9,68.5,11,7.2,Yes,No,No,Master's,78.0,Pass,B
+STU0600,Male,4.6,66.5,63.1,100.0,8,7.0,No,No,Yes,High School,73.4,Pass,B
+STU0601,Female,2.5,62.3,50.8,71.1,6,9.5,No,Yes,Yes,Master's,51.8,Pass,D
+STU0602,Male,4.8,92.0,70.2,77.2,10,7.9,No,Yes,Yes,High School,80.8,Pass,A
+STU0603,Male,2.5,69.3,56.2,60.2,5,5.7,No,Yes,No,Bachelor's,48.5,Pass,D
+STU0604,Male,3.7,78.0,64.9,72.4,6,7.3,No,Yes,Yes,Master's,75.8,Pass,B
+STU0605,Male,8.7,74.4,96.7,95.8,13,6.0,No,Yes,No,High School,94.0,Pass,A+
+STU0606,Male,6.3,85.5,77.0,80.3,8,7.4,Yes,Yes,Yes,High School,78.8,Pass,B
+STU0607,Male,4.4,87.1,83.6,85.0,14,5.3,No,Yes,Yes,PhD,84.9,Pass,A
+STU0608,Female,6.7,100.0,87.5,83.1,15,5.6,Yes,Yes,Yes,High School,99.2,Pass,A+
+STU0609,Male,3.2,78.2,51.8,57.3,8,7.3,Yes,Yes,Yes,Bachelor's,59.5,Pass,D
+STU0610,Female,1.7,63.4,43.5,65.0,6,8.0,No,Yes,Yes,Bachelor's,45.2,Pass,D
+STU0611,Male,2.1,66.6,37.2,52.4,2,7.5,No,No,No,High School,39.9,Fail,F
+STU0612,Male,5.4,68.1,65.8,82.6,9,7.9,Yes,Yes,Yes,Master's,91.0,Pass,A+
+STU0613,Male,0.5,50.6,50.1,49.3,0,7.3,No,Yes,No,Master's,35.9,Fail,F
+STU0614,Male,2.3,62.2,62.3,49.6,1,7.1,No,Yes,No,Bachelor's,56.6,Pass,D
+STU0615,Female,3.4,57.4,62.7,69.6,4,6.3,Yes,Yes,No,Master's,66.1,Pass,C
+STU0616,Male,5.4,77.8,70.9,65.2,12,7.8,Yes,Yes,No,High School,76.1,Pass,B
+STU0617,Male,1.7,87.2,61.1,77.0,4,8.1,Yes,Yes,Yes,High School,66.1,Pass,C
+STU0618,Female,3.3,69.4,64.4,65.4,4,6.8,No,No,Yes,Bachelor's,59.4,Pass,D
+STU0619,Female,6.3,88.8,91.0,100.0,10,6.8,No,No,Yes,PhD,92.7,Pass,A+
+STU0620,Female,5.9,83.1,87.3,93.7,17,8.7,No,No,No,High School,79.5,Pass,B
+STU0621,Male,6.5,63.0,66.9,64.1,2,6.9,Yes,No,No,High School,65.5,Pass,C
+STU0622,Female,5.4,84.4,61.3,53.6,9,7.0,No,No,Yes,Bachelor's,74.1,Pass,B
+STU0623,Male,3.4,42.2,41.0,50.0,0,7.5,No,Yes,Yes,Master's,45.9,Pass,D
+STU0624,Female,6.9,71.3,51.0,61.4,5,6.8,No,No,No,High School,64.6,Pass,C
+STU0625,Male,4.3,72.2,44.1,87.7,4,6.0,Yes,Yes,No,Bachelor's,64.2,Pass,C
+STU0626,Female,4.5,81.1,55.7,75.1,10,7.3,No,Yes,No,Master's,71.6,Pass,B
+STU0627,Male,4.4,65.5,54.9,77.7,7,6.9,No,Yes,No,Bachelor's,60.9,Pass,C
+STU0628,Female,2.7,56.1,53.4,64.1,5,9.0,Yes,Yes,No,High School,51.4,Pass,D
+STU0629,Male,2.7,59.1,35.9,60.5,6,7.8,Yes,Yes,No,High School,42.0,Fail,F
+STU0630,Male,3.5,71.8,64.2,73.0,10,6.2,Yes,Yes,Yes,Bachelor's,71.1,Pass,B
+STU0631,Male,5.4,77.6,67.9,90.8,12,7.7,Yes,Yes,Yes,Bachelor's,85.3,Pass,A
+STU0632,Male,3.8,87.9,57.5,78.7,6,7.3,No,Yes,No,Master's,79.4,Pass,B
+STU0633,Female,3.2,66.2,59.2,61.0,7,8.4,Yes,No,No,Bachelor's,64.9,Pass,C
+STU0634,Female,2.7,65.5,42.4,76.5,3,6.3,Yes,Yes,Yes,Bachelor's,51.0,Pass,D
+STU0635,Female,3.2,72.4,50.4,64.5,2,7.1,No,Yes,No,PhD,51.6,Pass,D
+STU0636,Female,0.8,75.1,61.5,58.3,0,6.8,Yes,Yes,Yes,Bachelor's,54.1,Pass,D
+STU0637,Male,1.5,68.0,38.7,36.3,0,7.0,Yes,Yes,No,Bachelor's,47.3,Pass,D
+STU0638,Male,2.6,81.4,45.0,76.8,6,5.9,No,Yes,Yes,PhD,58.8,Pass,D
+STU0639,Male,4.8,88.6,80.1,85.8,12,7.6,Yes,No,No,High School,87.9,Pass,A
+STU0640,Male,5.9,91.3,76.4,84.5,7,7.4,Yes,Yes,No,Master's,87.1,Pass,A
+STU0641,Male,3.2,56.4,55.3,61.1,7,8.4,Yes,Yes,Yes,Master's,67.4,Pass,C
+STU0642,Male,6.7,67.5,71.0,78.9,12,6.9,Yes,Yes,Yes,High School,73.1,Pass,B
+STU0643,Female,6.2,90.2,66.5,79.5,15,6.4,No,Yes,No,Bachelor's,90.4,Pass,A+
+STU0644,Female,4.7,76.5,56.4,74.6,7,7.8,Yes,No,Yes,High School,62.0,Pass,C
+STU0645,Male,6.3,92.8,72.9,91.2,8,6.0,Yes,Yes,Yes,High School,87.8,Pass,A
+STU0646,Male,4.3,72.8,75.7,70.9,8,8.1,No,No,No,Bachelor's,70.6,Pass,B
+STU0647,Female,3.9,78.7,45.9,73.6,5,8.1,No,Yes,Yes,High School,58.5,Pass,D
+STU0648,Male,6.2,82.1,71.9,81.2,9,8.3,Yes,Yes,Yes,Master's,84.6,Pass,A
+STU0649,Male,5.1,85.0,88.9,72.6,4,7.3,Yes,Yes,Yes,Master's,89.7,Pass,A
+STU0650,Female,5.8,84.6,62.8,78.5,8,6.3,No,No,No,Master's,75.1,Pass,B
+STU0651,Female,0.6,83.5,61.9,51.2,0,7.0,No,No,Yes,High School,52.6,Pass,D
+STU0652,Male,2.8,67.0,59.4,68.2,7,7.3,No,Yes,Yes,High School,68.6,Pass,C
+STU0653,Male,4.6,78.2,77.3,63.5,8,6.3,Yes,Yes,Yes,High School,78.9,Pass,B
+STU0654,Female,5.9,69.4,69.1,67.7,14,8.4,Yes,Yes,Yes,High School,88.2,Pass,A
+STU0655,Male,6.8,97.4,72.1,61.4,4,7.6,No,Yes,Yes,PhD,82.4,Pass,A
+STU0656,Female,2.5,80.3,65.5,70.3,6,5.9,No,No,Yes,Bachelor's,67.7,Pass,C
+STU0657,Male,4.8,74.3,48.1,84.1,9,9.1,No,Yes,Yes,High School,64.7,Pass,C
+STU0658,Female,1.2,89.6,52.0,59.5,0,7.0,Yes,Yes,Yes,Master's,55.5,Pass,D
+STU0659,Male,0.5,55.9,51.4,56.8,0,5.6,No,Yes,No,Bachelor's,37.0,Fail,F
+STU0660,Female,4.6,72.7,80.9,100.0,8,5.9,Yes,Yes,Yes,High School,84.0,Pass,A
+STU0661,Female,2.1,62.7,50.1,64.9,0,8.6,No,No,Yes,High School,44.9,Fail,F
+STU0662,Male,2.0,66.4,68.7,61.7,6,9.0,No,Yes,No,Bachelor's,61.8,Pass,C
+STU0663,Female,5.7,80.9,63.2,73.9,6,8.1,No,Yes,No,Master's,78.1,Pass,B
+STU0664,Female,6.0,83.3,71.4,82.4,10,8.4,Yes,Yes,No,High School,81.3,Pass,A
+STU0665,Female,4.2,64.3,59.4,59.8,6,8.3,No,Yes,Yes,Master's,49.6,Pass,D
+STU0666,Male,3.5,64.8,74.7,66.2,5,7.5,No,Yes,Yes,Master's,80.0,Pass,A
+STU0667,Male,6.4,100.0,78.9,100.0,11,7.3,No,No,Yes,Master's,90.2,Pass,A+
+STU0668,Male,6.5,98.3,82.0,100.0,17,7.5,Yes,Yes,Yes,High School,95.2,Pass,A+
+STU0669,Female,8.1,92.2,98.0,73.7,16,7.7,No,Yes,Yes,High School,93.1,Pass,A+
+STU0670,Female,0.5,78.5,61.7,58.8,1,6.0,Yes,Yes,No,Master's,51.6,Pass,D
+STU0671,Female,1.4,68.1,63.9,55.8,0,7.7,Yes,Yes,Yes,High School,52.9,Pass,D
+STU0672,Male,5.2,87.8,75.1,87.2,7,8.6,Yes,Yes,No,Bachelor's,79.1,Pass,B
+STU0673,Male,2.4,78.3,61.2,79.9,6,6.7,Yes,Yes,Yes,Master's,67.4,Pass,C
+STU0674,Male,4.6,84.2,68.0,100.0,10,6.5,Yes,Yes,Yes,High School,84.2,Pass,A
+STU0675,Male,3.2,76.4,63.6,62.7,7,7.4,No,Yes,No,Master's,78.6,Pass,B
+STU0676,Female,3.0,80.1,71.6,65.7,4,6.2,Yes,Yes,No,PhD,77.2,Pass,B
+STU0677,Male,4.5,81.2,57.5,81.7,5,5.4,Yes,Yes,Yes,Master's,75.4,Pass,B
+STU0678,Female,5.5,80.9,65.9,72.0,12,8.2,Yes,Yes,No,Bachelor's,78.2,Pass,B
+STU0679,Female,4.5,94.6,77.5,76.5,7,6.4,Yes,Yes,Yes,Master's,86.2,Pass,A
+STU0680,Female,2.7,66.5,54.1,62.3,4,6.9,No,Yes,Yes,Bachelor's,59.5,Pass,D
+STU0681,Female,2.1,66.4,41.9,33.8,0,6.2,No,Yes,No,Master's,38.9,Fail,F
+STU0682,Female,6.4,98.3,93.6,91.3,12,8.4,Yes,No,Yes,Master's,97.8,Pass,A+
+STU0683,Female,5.0,93.6,98.0,90.4,17,7.9,No,Yes,Yes,Master's,100.0,Pass,A+
+STU0684,Female,5.5,77.8,67.2,92.9,7,6.6,No,Yes,No,High School,79.1,Pass,B
+STU0685,Male,1.7,59.7,47.4,59.2,3,5.5,No,Yes,Yes,High School,42.6,Fail,F
+STU0686,Female,5.0,70.0,47.0,58.4,0,6.5,Yes,Yes,Yes,High School,50.6,Pass,D
+STU0687,Female,5.8,73.7,64.6,78.7,8,7.6,Yes,Yes,Yes,Bachelor's,76.7,Pass,B
+STU0688,Male,7.8,90.8,85.6,70.8,14,7.1,No,Yes,No,Bachelor's,84.3,Pass,A
+STU0689,Male,1.0,64.0,45.8,46.0,6,7.0,No,Yes,No,Bachelor's,45.6,Pass,D
+STU0690,Male,3.5,85.7,53.2,77.8,2,7.1,No,Yes,Yes,Bachelor's,65.0,Pass,C
+STU0691,Female,2.6,80.4,57.1,68.8,8,7.8,No,No,Yes,Master's,63.3,Pass,C
+STU0692,Male,4.3,63.9,64.2,89.1,12,6.9,Yes,Yes,No,Master's,79.6,Pass,B
+STU0693,Female,5.6,83.6,66.8,55.6,6,7.4,No,No,Yes,High School,70.5,Pass,B
+STU0694,Female,4.3,62.0,31.0,61.7,2,5.8,No,No,No,Master's,44.6,Fail,F
+STU0695,Male,3.3,84.3,60.3,71.0,8,9.5,No,No,No,Bachelor's,55.1,Pass,D
+STU0696,Male,5.0,88.1,61.4,92.9,6,6.6,No,Yes,Yes,Bachelor's,73.4,Pass,B
+STU0697,Male,4.0,75.4,66.3,79.7,5,7.1,No,Yes,Yes,High School,70.8,Pass,B
+STU0698,Male,5.6,83.3,55.5,86.6,13,7.6,No,Yes,Yes,Master's,87.1,Pass,A
+STU0699,Male,0.9,67.0,53.3,78.1,4,6.4,No,Yes,Yes,PhD,53.2,Pass,D
+STU0700,Female,0.7,74.7,62.8,56.1,1,6.9,No,No,Yes,Master's,54.3,Pass,D
+STU0701,Female,6.3,90.2,92.8,99.3,12,6.9,No,Yes,No,Master's,100.0,Pass,A+
+STU0702,Female,1.8,84.3,48.4,60.1,7,5.8,No,Yes,Yes,PhD,56.6,Pass,D
+STU0703,Female,4.2,89.2,71.7,66.4,11,7.4,Yes,Yes,No,Bachelor's,87.5,Pass,A
+STU0704,Male,6.5,99.7,75.5,97.0,12,5.0,No,Yes,No,Bachelor's,88.9,Pass,A
+STU0705,Female,3.4,54.0,41.3,50.1,8,8.9,Yes,Yes,Yes,Bachelor's,60.7,Pass,C
+STU0706,Male,3.2,80.6,55.4,73.6,8,7.8,Yes,Yes,Yes,PhD,75.7,Pass,B
+STU0707,Male,3.9,74.9,75.6,75.3,9,7.6,Yes,No,Yes,High School,88.4,Pass,A
+STU0708,Male,4.7,80.6,64.1,82.3,4,4.9,No,Yes,No,Bachelor's,59.5,Pass,D
+STU0709,Female,5.7,79.4,68.8,82.2,8,6.0,Yes,Yes,Yes,Master's,91.8,Pass,A+
+STU0710,Female,3.0,64.5,65.9,70.3,4,8.5,Yes,Yes,No,High School,67.6,Pass,C
+STU0711,Male,2.9,83.5,32.2,69.4,3,9.5,No,No,No,Master's,52.8,Pass,D
+STU0712,Male,4.9,72.4,59.6,69.6,3,8.3,Yes,Yes,No,Bachelor's,66.1,Pass,C
+STU0713,Male,7.0,94.6,63.8,75.0,12,8.1,No,Yes,No,PhD,88.4,Pass,A
+STU0714,Male,6.6,91.2,78.8,90.8,16,7.5,No,Yes,No,Master's,100.0,Pass,A+
+STU0715,Male,6.6,82.9,70.7,82.3,12,5.9,No,No,No,High School,69.5,Pass,C
+STU0716,Female,3.9,80.4,67.1,72.2,6,8.0,Yes,Yes,No,Master's,74.9,Pass,B
+STU0717,Male,3.8,69.1,65.2,74.3,5,5.6,Yes,Yes,No,Bachelor's,55.0,Pass,D
+STU0718,Female,3.6,75.2,61.1,87.2,7,5.5,No,No,No,Bachelor's,61.1,Pass,C
+STU0719,Male,3.0,61.3,58.9,61.9,3,5.4,No,Yes,No,Bachelor's,48.0,Pass,D
+STU0720,Male,3.1,74.6,66.3,68.4,8,8.0,Yes,Yes,Yes,Master's,73.4,Pass,B
+STU0721,Male,5.6,86.0,60.6,58.3,10,6.8,No,Yes,No,High School,85.3,Pass,A
+STU0722,Female,7.8,100.0,91.6,93.6,18,7.0,No,Yes,No,High School,100.0,Pass,A+
+STU0723,Female,5.6,79.3,87.6,92.8,8,6.9,Yes,Yes,No,Master's,84.1,Pass,A
+STU0724,Male,6.0,93.5,69.2,91.0,11,5.6,No,Yes,Yes,Bachelor's,83.6,Pass,A
+STU0725,Female,5.0,82.5,68.9,79.5,8,6.1,Yes,Yes,No,Bachelor's,81.7,Pass,A
+STU0726,Female,5.2,75.2,74.8,85.5,8,6.2,Yes,Yes,No,High School,76.3,Pass,B
+STU0727,Female,0.5,66.4,34.7,63.9,2,5.3,No,Yes,No,Bachelor's,32.8,Fail,F
+STU0728,Female,3.7,73.9,76.2,82.5,9,6.3,Yes,Yes,Yes,Master's,82.7,Pass,A
+STU0729,Female,4.2,69.4,53.7,84.5,11,5.7,No,Yes,No,High School,55.5,Pass,D
+STU0730,Male,5.4,97.1,65.6,94.2,10,7.6,No,No,No,Bachelor's,74.2,Pass,B
+STU0731,Female,3.9,80.7,60.3,74.6,8,7.7,Yes,Yes,No,PhD,77.0,Pass,B
+STU0732,Female,1.7,78.8,87.8,60.5,6,5.4,No,Yes,No,High School,65.3,Pass,C
+STU0733,Female,1.6,63.8,47.8,69.6,0,6.6,Yes,Yes,No,Master's,48.7,Pass,D
+STU0734,Female,3.2,80.1,50.8,74.9,8,9.0,Yes,Yes,No,High School,58.6,Pass,D
+STU0735,Female,6.3,89.3,79.9,100.0,12,5.8,No,Yes,Yes,Master's,89.1,Pass,A
+STU0736,Male,7.8,79.3,79.4,100.0,14,7.4,No,Yes,No,Master's,97.3,Pass,A+
+STU0737,Female,4.5,70.3,57.6,91.7,8,7.0,No,Yes,Yes,Master's,71.8,Pass,B
+STU0738,Female,4.2,87.8,61.7,79.5,3,8.2,Yes,Yes,No,High School,78.7,Pass,B
+STU0739,Female,4.0,83.4,32.6,75.1,4,7.2,Yes,Yes,No,Bachelor's,55.2,Pass,D
+STU0740,Female,5.9,79.9,67.9,64.6,14,6.4,No,Yes,Yes,Master's,81.3,Pass,A
+STU0741,Female,4.0,92.1,68.8,79.7,9,7.0,Yes,Yes,Yes,High School,77.9,Pass,B
+STU0742,Female,7.4,100.0,98.0,93.0,15,7.0,Yes,No,Yes,High School,100.0,Pass,A+
+STU0743,Male,2.8,74.2,74.6,73.8,6,6.8,No,Yes,No,High School,63.9,Pass,C
+STU0744,Female,7.2,88.2,74.8,86.4,15,5.4,Yes,Yes,No,PhD,100.0,Pass,A+
+STU0745,Female,2.5,64.2,50.2,63.5,4,8.3,Yes,Yes,Yes,Master's,50.9,Pass,D
+STU0746,Female,2.5,64.0,46.5,65.6,0,8.1,Yes,Yes,No,Bachelor's,61.8,Pass,C
+STU0747,Female,5.7,90.6,86.1,95.1,17,5.7,No,Yes,Yes,Master's,94.7,Pass,A+
+STU0748,Female,5.5,86.3,65.7,52.6,12,6.6,No,Yes,No,Bachelor's,77.4,Pass,B
+STU0749,Male,0.5,42.0,22.0,38.1,0,6.6,No,Yes,Yes,Bachelor's,29.0,Fail,F
+STU0750,Male,4.3,81.8,69.7,90.7,5,5.6,Yes,Yes,Yes,Bachelor's,79.6,Pass,B
+STU0751,Female,5.8,93.5,98.0,100.0,17,4.8,Yes,Yes,Yes,Bachelor's,94.0,Pass,A+
+STU0752,Female,2.0,66.4,40.6,62.8,1,6.1,No,Yes,No,High School,45.3,Pass,D
+STU0753,Female,5.7,77.9,95.4,100.0,8,6.5,No,No,Yes,Master's,99.9,Pass,A+
+STU0754,Female,0.5,46.0,22.0,48.4,0,5.2,No,Yes,No,Master's,15.0,Fail,F
+STU0755,Male,3.5,79.6,81.5,78.4,18,7.1,No,No,Yes,Bachelor's,95.1,Pass,A+
+STU0756,Female,4.3,85.8,58.5,79.5,7,8.2,No,Yes,Yes,Bachelor's,73.0,Pass,B
+STU0757,Female,0.8,52.5,35.1,50.2,0,7.9,No,No,Yes,High School,27.8,Fail,F
+STU0758,Male,4.3,95.9,70.7,69.3,5,6.8,No,Yes,Yes,PhD,74.0,Pass,B
+STU0759,Female,6.1,96.1,85.1,81.1,17,4.8,Yes,Yes,No,Master's,90.0,Pass,A+
+STU0760,Female,5.8,81.0,72.8,69.2,12,7.7,No,Yes,Yes,PhD,74.2,Pass,B
+STU0761,Male,6.0,88.3,67.1,87.6,15,7.1,No,Yes,No,Bachelor's,81.9,Pass,A
+STU0762,Female,4.5,72.7,67.7,72.2,7,7.4,No,No,Yes,High School,66.5,Pass,C
+STU0763,Female,1.3,64.5,54.0,51.0,3,9.1,No,Yes,Yes,High School,39.6,Fail,F
+STU0764,Female,4.3,72.8,66.5,73.1,6,6.0,No,Yes,Yes,High School,70.0,Pass,B
+STU0765,Male,5.0,86.3,68.2,92.4,13,4.0,No,Yes,Yes,High School,65.4,Pass,C
+STU0766,Female,4.8,91.4,81.2,90.6,11,5.7,Yes,No,No,High School,79.0,Pass,B
+STU0767,Female,1.5,67.0,35.5,43.0,3,7.5,No,Yes,No,PhD,42.6,Fail,F
+STU0768,Female,1.0,42.0,41.2,43.3,1,6.9,No,Yes,Yes,High School,35.4,Fail,F
+STU0769,Female,3.2,80.5,58.0,75.5,2,5.5,Yes,No,No,High School,57.6,Pass,D
+STU0770,Male,0.6,57.0,36.9,40.9,0,5.3,No,No,No,Master's,22.7,Fail,F
+STU0771,Female,1.8,58.0,57.9,73.8,0,6.5,No,Yes,No,Bachelor's,51.9,Pass,D
+STU0772,Male,6.0,60.9,70.5,97.2,3,5.5,No,Yes,No,Master's,69.5,Pass,C
+STU0773,Male,1.6,49.3,56.8,74.4,3,7.5,Yes,No,No,Bachelor's,47.0,Pass,D
+STU0774,Male,4.0,83.2,72.1,85.9,8,6.4,No,Yes,No,Master's,75.9,Pass,B
+STU0775,Female,3.4,80.2,58.4,83.0,7,6.2,Yes,Yes,No,Bachelor's,72.6,Pass,B
+STU0776,Male,4.1,78.7,47.9,92.7,8,6.0,Yes,Yes,No,Bachelor's,70.4,Pass,B
+STU0777,Male,6.0,76.3,66.6,54.0,13,7.2,No,Yes,No,Master's,75.9,Pass,B
+STU0778,Female,1.0,47.5,28.2,48.7,0,6.9,Yes,Yes,Yes,Bachelor's,38.1,Fail,F
+STU0779,Male,3.4,70.4,45.8,78.3,11,7.1,Yes,Yes,No,Bachelor's,61.0,Pass,C
+STU0780,Male,5.8,81.8,72.4,74.7,10,7.1,No,Yes,No,Bachelor's,74.5,Pass,B
+STU0781,Female,1.7,75.6,67.1,81.2,6,6.8,Yes,Yes,Yes,High School,66.0,Pass,C
+STU0782,Male,7.7,82.2,71.1,84.8,13,5.7,No,Yes,No,Master's,90.6,Pass,A+
+STU0783,Female,8.2,95.8,76.3,86.9,8,6.1,No,Yes,No,High School,83.8,Pass,A
+STU0784,Male,0.5,62.9,56.2,60.3,5,6.4,No,Yes,Yes,High School,44.3,Fail,F
+STU0785,Male,4.4,73.6,72.5,71.1,1,9.3,No,Yes,No,High School,70.9,Pass,B
+STU0786,Female,4.5,81.8,80.2,75.8,8,5.3,No,Yes,No,Master's,74.3,Pass,B
+STU0787,Male,3.7,84.8,39.9,74.8,6,6.4,Yes,Yes,No,Bachelor's,73.4,Pass,B
+STU0788,Female,4.0,78.9,64.9,67.8,5,7.0,No,Yes,Yes,Bachelor's,66.4,Pass,C
+STU0789,Male,5.2,73.2,68.2,84.8,6,6.6,Yes,No,Yes,Master's,71.5,Pass,B
+STU0790,Male,3.2,78.4,51.9,73.8,10,8.1,No,Yes,No,High School,61.9,Pass,C
+STU0791,Female,3.5,97.5,68.5,86.6,11,6.5,No,No,Yes,Master's,77.7,Pass,B
+STU0792,Female,3.2,73.3,62.8,56.6,2,6.6,Yes,Yes,Yes,High School,58.3,Pass,D
+STU0793,Female,5.5,93.6,71.1,62.8,8,7.8,Yes,Yes,Yes,High School,94.1,Pass,A+
+STU0794,Female,2.5,82.8,74.1,69.9,1,9.0,No,No,Yes,Bachelor's,64.8,Pass,C
+STU0795,Female,1.3,64.5,65.2,93.8,5,8.5,Yes,No,No,Master's,65.7,Pass,C
+STU0796,Female,6.7,81.3,64.0,90.8,8,6.7,Yes,Yes,No,High School,76.2,Pass,B
+STU0797,Female,2.6,60.4,54.1,61.2,0,6.8,Yes,Yes,No,Bachelor's,52.0,Pass,D
+STU0798,Female,1.8,58.7,22.0,61.5,1,7.0,No,Yes,No,High School,38.9,Fail,F
+STU0799,Male,4.1,75.6,65.1,83.5,9,7.1,No,Yes,Yes,Bachelor's,65.1,Pass,C
+STU0800,Male,5.3,78.9,56.9,64.6,12,5.9,No,Yes,Yes,Bachelor's,63.6,Pass,C
+STU0801,Male,8.0,86.7,81.6,100.0,13,8.0,No,No,Yes,Bachelor's,90.0,Pass,A+
+STU0802,Female,4.4,72.2,60.1,69.4,5,7.1,Yes,Yes,Yes,Bachelor's,77.2,Pass,B
+STU0803,Male,4.5,97.1,90.4,86.2,18,6.8,Yes,Yes,Yes,High School,96.3,Pass,A+
+STU0804,Male,1.6,68.5,67.2,65.3,3,5.4,No,Yes,Yes,Bachelor's,57.0,Pass,D
+STU0805,Female,2.4,52.6,51.3,75.3,5,7.0,No,Yes,Yes,Bachelor's,55.1,Pass,D
+STU0806,Female,2.5,60.8,69.9,55.7,1,4.7,No,Yes,Yes,Bachelor's,57.1,Pass,D
+STU0807,Male,0.5,44.7,41.1,36.4,1,6.2,No,Yes,No,High School,19.1,Fail,F
+STU0808,Female,7.5,98.7,74.9,95.4,10,6.3,No,Yes,No,Bachelor's,91.3,Pass,A+
+STU0809,Female,4.4,92.7,74.0,63.0,9,7.2,No,Yes,No,Bachelor's,76.9,Pass,B
+STU0810,Male,7.3,91.4,72.7,82.6,8,9.1,No,Yes,No,High School,83.0,Pass,A
+STU0811,Female,5.7,68.3,62.3,83.8,5,7.6,No,Yes,No,High School,63.6,Pass,C
+STU0812,Female,6.3,98.2,78.7,96.8,18,8.6,No,No,Yes,Bachelor's,92.7,Pass,A+
+STU0813,Male,4.4,72.0,58.1,82.6,5,7.6,No,Yes,No,Master's,67.9,Pass,C
+STU0814,Male,2.0,62.0,55.8,73.0,6,8.2,No,Yes,Yes,High School,50.6,Pass,D
+STU0815,Female,7.1,100.0,80.5,100.0,18,9.0,No,Yes,Yes,Master's,91.4,Pass,A+
+STU0816,Male,4.3,89.7,78.0,72.7,9,6.1,Yes,Yes,Yes,Bachelor's,79.7,Pass,B
+STU0817,Male,5.5,100.0,94.9,95.5,17,6.0,Yes,Yes,Yes,Master's,100.0,Pass,A+
+STU0818,Male,4.1,74.8,76.3,71.0,9,7.7,No,Yes,Yes,Bachelor's,73.0,Pass,B
+STU0819,Male,3.0,81.8,54.9,78.0,5,6.9,No,Yes,No,Bachelor's,61.6,Pass,C
+STU0820,Female,2.9,66.6,65.5,66.2,6,7.2,No,No,No,Bachelor's,51.8,Pass,D
+STU0821,Female,3.1,67.0,31.0,76.4,7,6.6,No,Yes,No,PhD,51.7,Pass,D
+STU0822,Male,2.6,68.3,46.4,62.9,3,6.2,Yes,Yes,No,Bachelor's,59.6,Pass,D
+STU0823,Female,8.3,93.8,73.1,100.0,11,8.8,No,Yes,No,Bachelor's,91.2,Pass,A+
+STU0824,Male,3.0,60.5,68.2,80.8,4,5.6,No,No,Yes,Bachelor's,58.8,Pass,D
+STU0825,Male,6.7,81.2,78.9,80.1,13,7.7,No,No,No,Master's,87.0,Pass,A
+STU0826,Female,1.3,64.9,43.2,65.7,5,7.5,No,Yes,No,High School,41.7,Fail,F
+STU0827,Male,4.5,77.1,62.9,78.8,6,5.1,Yes,Yes,Yes,Bachelor's,76.4,Pass,B
+STU0828,Female,4.8,100.0,73.9,85.6,4,5.9,No,Yes,Yes,Bachelor's,88.6,Pass,A
+STU0829,Male,4.3,72.2,73.6,75.0,6,6.1,No,Yes,No,PhD,74.5,Pass,B
+STU0830,Female,5.6,77.8,64.2,71.6,11,7.5,No,Yes,No,Bachelor's,88.6,Pass,A
+STU0831,Male,5.4,67.4,53.3,68.5,6,6.5,No,Yes,Yes,Bachelor's,60.2,Pass,C
+STU0832,Male,7.2,86.6,67.1,70.3,13,6.8,Yes,Yes,No,PhD,81.0,Pass,A
+STU0833,Female,0.5,54.6,22.0,52.8,0,5.2,No,Yes,Yes,Bachelor's,17.7,Fail,F
+STU0834,Male,5.0,94.5,79.5,66.1,12,9.5,No,No,Yes,High School,75.2,Pass,B
+STU0835,Male,6.5,96.7,95.9,94.3,17,7.0,Yes,Yes,Yes,High School,100.0,Pass,A+
+STU0836,Male,0.7,53.2,35.6,61.9,1,7.5,No,Yes,Yes,High School,33.3,Fail,F
+STU0837,Male,2.2,62.5,68.4,75.8,5,6.3,Yes,Yes,No,High School,58.6,Pass,D
+STU0838,Male,3.5,86.9,57.7,54.5,8,6.1,Yes,Yes,Yes,Bachelor's,63.8,Pass,C
+STU0839,Female,3.9,82.8,70.7,69.3,7,9.1,Yes,Yes,No,Master's,81.3,Pass,A
+STU0840,Male,2.7,81.6,84.1,81.6,5,4.7,Yes,Yes,Yes,Master's,78.6,Pass,B
+STU0841,Female,4.8,71.7,70.5,79.1,10,7.2,No,Yes,No,High School,71.1,Pass,B
+STU0842,Male,6.7,74.2,57.4,94.7,13,5.5,No,Yes,No,Bachelor's,62.9,Pass,C
+STU0843,Male,7.0,91.5,96.9,78.0,16,6.4,Yes,Yes,No,High School,93.0,Pass,A+
+STU0844,Female,3.3,80.5,65.8,51.4,7,6.2,No,Yes,No,PhD,76.6,Pass,B
+STU0845,Female,6.4,90.2,98.0,100.0,14,5.8,No,Yes,No,High School,97.9,Pass,A+
+STU0846,Male,5.1,78.5,75.3,71.9,6,6.9,Yes,Yes,No,Bachelor's,79.4,Pass,B
+STU0847,Female,1.0,85.4,66.3,49.7,3,4.0,Yes,Yes,No,Bachelor's,56.0,Pass,D
+STU0848,Male,3.6,62.1,56.1,59.8,3,6.5,No,Yes,No,Bachelor's,66.5,Pass,C
+STU0849,Female,3.1,83.4,50.7,80.0,4,6.8,Yes,Yes,Yes,Bachelor's,66.0,Pass,C
+STU0850,Male,8.5,100.0,86.5,79.6,11,5.3,No,Yes,Yes,Master's,91.1,Pass,A+
+STU0851,Female,0.5,51.2,33.2,79.4,0,8.6,Yes,Yes,Yes,High School,32.8,Fail,F
+STU0852,Female,2.7,56.2,44.3,47.8,0,6.2,No,Yes,Yes,Master's,44.6,Fail,F
+STU0853,Male,4.1,77.0,64.0,74.8,0,6.6,No,Yes,Yes,Bachelor's,57.4,Pass,D
+STU0854,Male,5.6,83.7,83.3,74.2,12,6.2,Yes,Yes,Yes,Master's,82.6,Pass,A
+STU0855,Female,2.2,66.2,59.6,69.7,12,6.8,Yes,Yes,No,Master's,60.2,Pass,C
+STU0856,Female,4.6,88.4,59.1,71.5,12,8.4,No,No,Yes,PhD,80.7,Pass,A
+STU0857,Male,2.7,52.9,34.4,43.3,0,9.5,No,Yes,No,High School,24.6,Fail,F
+STU0858,Male,7.5,97.3,81.4,100.0,12,7.8,No,Yes,Yes,High School,100.0,Pass,A+
+STU0859,Female,6.6,84.7,87.9,79.3,7,8.2,Yes,Yes,No,High School,83.7,Pass,A
+STU0860,Male,0.9,57.2,34.6,49.2,0,8.9,Yes,Yes,Yes,High School,44.1,Fail,F
+STU0861,Male,4.2,91.0,80.6,91.1,6,7.2,No,Yes,Yes,Bachelor's,81.2,Pass,A
+STU0862,Male,3.2,76.8,73.9,94.6,7,8.7,No,Yes,Yes,PhD,69.6,Pass,C
+STU0863,Male,7.9,99.2,82.6,100.0,13,7.8,Yes,Yes,No,PhD,100.0,Pass,A+
+STU0864,Male,3.8,65.1,56.4,64.8,9,7.1,No,Yes,Yes,Bachelor's,71.9,Pass,B
+STU0865,Female,7.3,93.2,65.4,88.1,14,7.3,No,Yes,No,Bachelor's,80.7,Pass,A
+STU0866,Male,5.7,65.5,65.5,62.3,9,4.8,Yes,Yes,Yes,Master's,66.6,Pass,C
+STU0867,Male,5.9,86.4,58.0,92.9,11,7.2,Yes,Yes,No,PhD,79.4,Pass,B
+STU0868,Male,1.3,64.8,51.7,38.6,0,5.1,Yes,Yes,Yes,High School,39.5,Fail,F
+STU0869,Female,3.2,69.5,49.6,53.7,0,5.0,No,No,No,Bachelor's,43.0,Fail,F
+STU0870,Female,3.2,59.9,54.2,66.7,0,7.1,No,Yes,Yes,Master's,55.0,Pass,D
+STU0871,Male,3.5,66.1,42.8,75.9,8,5.6,No,Yes,Yes,High School,43.5,Fail,F
+STU0872,Female,5.8,78.9,55.5,77.9,9,6.9,Yes,Yes,Yes,Bachelor's,72.5,Pass,B
+STU0873,Male,4.4,82.4,67.7,91.8,2,7.1,No,Yes,Yes,PhD,79.7,Pass,B
+STU0874,Female,4.5,70.8,93.0,89.2,10,7.1,No,Yes,Yes,PhD,89.2,Pass,A
+STU0875,Male,6.7,92.0,74.6,94.2,9,5.9,No,Yes,No,Master's,82.9,Pass,A
+STU0876,Male,2.9,71.1,59.8,52.8,8,7.9,No,Yes,Yes,Master's,60.0,Pass,C
+STU0877,Female,5.3,79.9,64.4,95.3,7,6.8,Yes,Yes,Yes,High School,74.6,Pass,B
+STU0878,Female,2.4,71.9,52.3,56.0,5,7.4,No,Yes,No,Bachelor's,63.3,Pass,C
+STU0879,Male,2.1,73.8,68.6,84.9,7,5.5,No,Yes,Yes,Bachelor's,58.5,Pass,D
+STU0880,Male,7.2,82.7,69.8,100.0,8,6.7,No,Yes,Yes,Bachelor's,86.5,Pass,A
+STU0881,Female,1.9,42.0,22.0,51.2,0,8.2,Yes,Yes,No,Bachelor's,33.8,Fail,F
+STU0882,Male,8.8,100.0,98.0,100.0,20,8.0,No,Yes,No,Bachelor's,100.0,Pass,A+
+STU0883,Male,4.4,75.1,70.7,47.4,9,6.0,No,Yes,No,Bachelor's,64.2,Pass,C
+STU0884,Female,2.9,66.0,64.7,64.9,5,6.3,Yes,Yes,Yes,Master's,65.7,Pass,C
+STU0885,Female,8.9,100.0,86.9,100.0,13,5.8,No,Yes,No,Bachelor's,95.4,Pass,A+
+STU0886,Female,3.2,84.5,70.5,78.5,7,6.1,No,Yes,Yes,Bachelor's,69.2,Pass,C
+STU0887,Female,3.4,76.9,66.3,60.7,5,5.3,Yes,Yes,No,High School,63.8,Pass,C
+STU0888,Female,6.4,83.6,66.5,73.4,9,6.7,No,No,No,High School,74.5,Pass,B
+STU0889,Female,6.4,83.7,86.4,64.9,16,7.6,No,Yes,No,Master's,100.0,Pass,A+
+STU0890,Male,6.7,84.7,63.1,83.7,11,6.0,No,Yes,Yes,Bachelor's,79.1,Pass,B
+STU0891,Female,2.3,74.5,62.1,51.4,6,6.8,Yes,Yes,Yes,High School,52.8,Pass,D
+STU0892,Male,6.6,100.0,77.2,99.1,15,6.6,Yes,No,No,Master's,100.0,Pass,A+
+STU0893,Female,8.1,86.6,85.3,99.4,15,8.1,No,Yes,No,Bachelor's,94.5,Pass,A+
+STU0894,Female,4.2,75.7,61.7,68.9,11,6.2,Yes,Yes,No,High School,81.1,Pass,A
+STU0895,Male,5.3,97.2,64.9,89.2,11,6.2,No,No,No,High School,82.8,Pass,A
+STU0896,Male,5.9,100.0,79.4,92.6,16,5.9,No,Yes,No,High School,85.8,Pass,A
+STU0897,Female,6.3,76.1,56.4,83.7,13,5.6,Yes,No,Yes,Bachelor's,77.1,Pass,B
+STU0898,Female,3.2,97.1,68.7,60.8,5,7.5,No,Yes,Yes,High School,67.1,Pass,C
+STU0899,Female,4.3,70.9,56.2,81.6,4,6.7,No,Yes,Yes,High School,62.9,Pass,C
+STU0900,Male,4.1,87.1,80.1,65.9,12,7.0,No,Yes,Yes,High School,83.9,Pass,A
+STU0901,Female,5.7,79.6,61.6,55.6,7,8.4,No,Yes,Yes,Bachelor's,75.3,Pass,B
+STU0902,Female,5.6,81.1,63.0,74.5,4,8.4,Yes,No,No,High School,73.6,Pass,B
+STU0903,Female,2.1,60.3,47.8,56.6,2,5.0,Yes,Yes,No,Master's,46.8,Pass,D
+STU0904,Female,0.9,60.4,47.0,60.8,5,7.6,No,No,No,High School,54.6,Pass,D
+STU0905,Male,5.8,75.8,38.4,68.1,3,7.2,No,Yes,Yes,Bachelor's,56.5,Pass,D
+STU0906,Male,3.6,67.3,59.6,91.0,9,6.4,No,Yes,No,Bachelor's,59.0,Pass,D
+STU0907,Female,4.9,100.0,87.4,88.9,5,7.3,No,No,No,Bachelor's,77.3,Pass,B
+STU0908,Female,2.3,76.1,80.2,75.1,5,4.9,Yes,Yes,No,High School,72.6,Pass,B
+STU0909,Female,2.0,71.1,64.8,64.5,8,8.6,No,No,No,Master's,61.0,Pass,C
+STU0910,Female,1.0,62.8,39.0,71.3,1,7.5,Yes,Yes,No,Master's,48.4,Pass,D
+STU0911,Male,5.1,87.5,77.1,90.9,12,5.9,Yes,Yes,No,High School,81.3,Pass,A
+STU0912,Male,6.8,88.5,67.2,92.2,15,6.2,No,Yes,Yes,High School,80.7,Pass,A
+STU0913,Male,3.7,64.7,76.3,80.3,1,4.9,No,Yes,No,Master's,58.2,Pass,D
+STU0914,Male,4.1,73.2,67.8,52.6,6,6.5,No,Yes,Yes,Bachelor's,69.5,Pass,C
+STU0915,Male,4.6,84.1,79.5,64.4,10,6.3,Yes,Yes,Yes,High School,80.4,Pass,A
+STU0916,Male,3.0,77.3,52.8,63.8,9,5.4,No,Yes,Yes,High School,58.9,Pass,D
+STU0917,Female,7.6,78.8,86.0,83.1,8,7.8,No,Yes,No,Bachelor's,88.5,Pass,A
+STU0918,Female,6.7,95.9,98.0,100.0,14,8.4,No,No,No,Master's,97.6,Pass,A+
+STU0919,Female,5.1,74.3,77.6,77.8,6,6.9,No,Yes,No,Bachelor's,68.8,Pass,C
+STU0920,Male,0.8,76.2,53.6,66.3,0,6.5,No,Yes,Yes,PhD,43.8,Fail,F
+STU0921,Female,7.0,80.3,70.4,71.2,14,7.4,No,No,Yes,Bachelor's,96.7,Pass,A+
+STU0922,Male,2.8,75.9,63.1,67.3,4,6.9,Yes,Yes,No,High School,72.3,Pass,B
+STU0923,Male,3.9,74.6,55.8,50.8,2,5.7,Yes,Yes,Yes,Bachelor's,66.4,Pass,C
+STU0924,Male,5.0,83.8,71.2,84.4,8,6.1,No,Yes,No,Bachelor's,72.4,Pass,B
+STU0925,Female,6.6,80.6,77.1,68.5,11,6.6,No,Yes,Yes,High School,80.5,Pass,A
+STU0926,Female,4.8,66.1,71.4,77.0,5,7.2,Yes,Yes,No,High School,68.4,Pass,C
+STU0927,Female,3.0,79.4,72.0,53.9,1,6.9,Yes,Yes,No,Bachelor's,60.9,Pass,C
+STU0928,Male,4.5,61.4,48.1,64.7,4,7.1,No,Yes,No,Master's,55.5,Pass,D
+STU0929,Male,2.9,77.2,57.8,78.7,4,5.1,No,Yes,Yes,High School,62.3,Pass,C
+STU0930,Male,4.6,75.6,61.8,73.6,4,7.7,Yes,Yes,No,Bachelor's,75.3,Pass,B
+STU0931,Female,2.2,69.0,53.9,46.0,3,6.9,No,Yes,No,Bachelor's,47.1,Pass,D
+STU0932,Female,7.3,100.0,85.0,87.3,16,9.5,No,Yes,No,Bachelor's,90.4,Pass,A+
+STU0933,Female,4.1,73.8,84.7,61.8,6,6.5,No,Yes,No,Master's,80.5,Pass,A
+STU0934,Male,5.0,76.2,75.0,62.8,9,7.3,Yes,No,Yes,Master's,77.1,Pass,B
+STU0935,Male,3.8,89.5,77.1,79.9,15,9.5,No,Yes,No,Master's,81.8,Pass,A
+STU0936,Female,5.6,81.8,89.6,88.1,17,7.1,Yes,Yes,Yes,High School,98.4,Pass,A+
+STU0937,Male,3.7,51.8,54.9,74.5,2,6.8,No,Yes,Yes,Bachelor's,58.9,Pass,D
+STU0938,Female,3.8,84.4,65.4,80.8,4,5.8,No,Yes,No,Bachelor's,68.2,Pass,C
+STU0939,Male,3.8,66.8,49.8,71.1,3,8.7,No,Yes,No,High School,50.6,Pass,D
+STU0940,Female,5.0,86.8,68.6,76.1,12,5.6,Yes,Yes,Yes,High School,74.9,Pass,B
+STU0941,Female,3.7,90.6,54.0,64.2,6,7.4,No,No,Yes,High School,56.4,Pass,D
+STU0942,Male,3.5,73.7,65.1,65.4,6,6.4,Yes,Yes,Yes,Bachelor's,61.8,Pass,C
+STU0943,Female,0.9,68.7,47.7,43.9,6,6.7,No,Yes,Yes,Bachelor's,46.2,Pass,D
+STU0944,Female,7.9,88.5,69.8,75.7,11,5.3,No,Yes,No,High School,79.6,Pass,B
+STU0945,Female,5.5,92.0,63.3,76.8,10,8.4,No,Yes,Yes,Master's,72.4,Pass,B
+STU0946,Female,2.1,50.7,46.8,55.3,2,6.6,No,Yes,No,PhD,49.4,Pass,D
+STU0947,Male,6.6,87.0,64.0,100.0,9,5.5,No,Yes,Yes,High School,79.2,Pass,B
+STU0948,Male,2.5,86.9,72.8,62.6,11,8.3,No,Yes,Yes,PhD,67.4,Pass,C
+STU0949,Male,3.8,94.6,95.8,88.2,10,6.3,No,No,No,High School,83.7,Pass,A
+STU0950,Female,3.1,81.9,42.8,54.5,9,7.3,No,No,Yes,PhD,68.5,Pass,C
+STU0951,Male,1.4,64.3,59.1,59.6,1,7.9,Yes,Yes,Yes,PhD,61.9,Pass,C
+STU0952,Female,2.3,82.1,34.7,58.6,1,7.4,No,Yes,No,High School,35.8,Fail,F
+STU0953,Female,4.8,97.9,66.3,85.3,5,4.4,Yes,Yes,No,Master's,74.0,Pass,B
+STU0954,Female,5.9,85.5,59.3,75.1,7,7.7,No,No,No,PhD,69.3,Pass,C
+STU0955,Male,1.4,70.2,62.6,59.8,1,6.8,Yes,Yes,Yes,Master's,63.9,Pass,C
+STU0956,Male,4.6,87.1,53.0,69.6,0,6.5,Yes,Yes,No,PhD,64.3,Pass,C
+STU0957,Male,1.6,47.9,24.5,40.6,0,6.8,No,Yes,No,Bachelor's,29.4,Fail,F
+STU0958,Male,6.0,78.4,78.1,78.0,10,5.0,Yes,Yes,No,High School,73.4,Pass,B
+STU0959,Female,2.4,78.3,49.2,60.7,5,7.1,No,Yes,Yes,Master's,59.3,Pass,D
+STU0960,Male,6.2,84.3,54.4,79.5,10,5.3,No,No,Yes,Bachelor's,63.3,Pass,C
+STU0961,Male,2.1,60.9,49.7,65.1,0,6.6,Yes,Yes,Yes,Bachelor's,51.8,Pass,D
+STU0962,Female,6.1,77.9,44.4,72.6,6,7.1,Yes,No,Yes,Bachelor's,59.7,Pass,D
+STU0963,Female,2.6,53.3,49.4,65.7,4,8.1,No,Yes,No,Bachelor's,54.1,Pass,D
+STU0964,Female,5.3,78.8,61.0,59.5,13,6.0,Yes,Yes,Yes,High School,74.2,Pass,B
+STU0965,Male,4.8,76.9,76.9,84.0,6,8.6,Yes,Yes,Yes,Master's,74.1,Pass,B
+STU0966,Female,5.7,99.4,92.8,80.1,10,8.0,Yes,Yes,Yes,High School,100.0,Pass,A+
+STU0967,Male,6.1,95.6,84.5,91.0,8,6.4,No,Yes,No,Master's,88.5,Pass,A
+STU0968,Female,5.1,91.8,74.4,95.7,6,5.6,Yes,Yes,Yes,Master's,84.6,Pass,A
+STU0969,Male,2.2,87.6,55.0,76.5,9,5.2,Yes,Yes,Yes,Bachelor's,67.9,Pass,C
+STU0970,Female,0.5,62.2,66.6,58.2,5,7.2,No,Yes,Yes,Bachelor's,54.9,Pass,D
+STU0971,Female,6.1,86.6,79.5,78.3,13,6.1,No,Yes,No,High School,88.5,Pass,A
+STU0972,Female,7.4,97.6,90.8,92.0,16,8.3,Yes,Yes,Yes,PhD,100.0,Pass,A+
+STU0973,Female,8.5,100.0,86.9,88.6,20,6.1,Yes,Yes,No,Master's,100.0,Pass,A+
+STU0974,Male,5.0,100.0,62.1,74.6,9,5.9,No,No,Yes,Bachelor's,73.3,Pass,B
+STU0975,Female,0.5,45.4,37.6,60.9,0,7.2,No,Yes,Yes,High School,34.3,Fail,F
+STU0976,Male,2.4,64.6,68.4,69.0,0,6.1,No,Yes,Yes,High School,58.6,Pass,D
+STU0977,Female,3.8,69.1,48.4,67.8,8,6.9,No,Yes,Yes,Bachelor's,67.8,Pass,C
+STU0978,Female,3.7,84.1,61.5,61.3,9,8.0,Yes,Yes,Yes,PhD,80.4,Pass,A
+STU0979,Male,6.6,83.2,76.1,84.4,12,7.0,No,Yes,No,Master's,84.5,Pass,A
+STU0980,Female,9.1,95.4,81.1,86.0,12,7.0,No,No,No,High School,84.9,Pass,A
+STU0981,Male,6.7,100.0,72.3,90.9,14,7.1,No,Yes,Yes,Master's,92.1,Pass,A+
+STU0982,Male,5.8,81.7,92.5,87.3,12,5.0,Yes,Yes,Yes,Bachelor's,84.9,Pass,A
+STU0983,Male,3.9,78.1,80.0,62.2,10,7.4,Yes,Yes,No,Master's,77.3,Pass,B
+STU0984,Female,5.1,64.0,51.5,70.3,3,7.1,Yes,Yes,Yes,High School,51.4,Pass,D
+STU0985,Female,5.0,80.5,60.8,84.3,13,7.9,Yes,Yes,Yes,Bachelor's,73.0,Pass,B
+STU0986,Male,2.9,60.8,72.7,73.2,10,7.6,Yes,Yes,Yes,PhD,87.9,Pass,A
+STU0987,Female,2.7,61.9,43.8,60.7,0,6.7,No,Yes,Yes,High School,42.9,Fail,F
+STU0988,Female,2.9,71.7,70.5,49.1,7,8.1,Yes,Yes,Yes,Bachelor's,79.9,Pass,B
+STU0989,Female,6.2,86.0,89.1,100.0,4,6.6,No,Yes,No,PhD,91.7,Pass,A+
+STU0990,Male,2.7,85.1,61.7,77.4,9,7.2,Yes,Yes,No,High School,70.8,Pass,B
+STU0991,Male,8.6,100.0,88.7,86.1,11,6.5,Yes,Yes,No,High School,88.6,Pass,A
+STU0992,Male,4.3,88.1,78.3,67.5,6,7.4,No,No,Yes,Bachelor's,76.0,Pass,B
+STU0993,Male,9.2,100.0,98.0,100.0,15,6.5,No,Yes,Yes,Bachelor's,100.0,Pass,A+
+STU0994,Female,4.1,78.9,49.7,81.7,7,8.8,Yes,Yes,Yes,High School,73.9,Pass,B
+STU0995,Male,4.0,73.2,68.5,68.8,9,9.2,No,Yes,Yes,Bachelor's,70.7,Pass,B
+STU0996,Female,0.7,60.6,43.2,65.2,0,7.9,Yes,Yes,Yes,Master's,40.6,Fail,F
+STU0997,Male,6.8,97.7,71.6,69.8,12,8.7,Yes,Yes,Yes,High School,80.6,Pass,A
+STU0998,Female,2.2,66.5,57.4,55.3,2,5.1,No,Yes,Yes,Bachelor's,44.0,Fail,F
+STU0999,Male,2.6,73.8,42.9,45.2,8,5.3,Yes,No,Yes,Master's,58.3,Pass,D
+STU1000,Female,5.9,84.8,76.5,77.6,13,6.5,No,Yes,Yes,Bachelor's,93.1,Pass,A+
